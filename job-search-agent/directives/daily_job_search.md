@@ -1,5 +1,21 @@
 # Combined Job Search (Indeed + Dice) - SKILL.md
 
+## ⚠️ CRITICAL ENVIRONMENT REQUIREMENT
+
+**THIS WORKFLOW ONLY WORKS IN CLAUDE iOS/WEB APP WITH MCP CONNECTORS**
+
+Claude Code CLI environment has network restrictions that prevent:
+- Direct access to Indeed.com and Dice.com job postings
+- MCP connector functionality (Indeed:search_jobs, Dice:search_jobs blocked)
+- Job posting validation (cannot fetch pages to check application status/dates)
+- Reliable filtering of old/expired postings
+
+**DO NOT run daily job search in Claude Code CLI** - results will contain old, expired, or closed job postings that waste application time.
+
+**REQUIRED:** Use Claude iOS or Web app where Indeed and Dice MCP connectors are properly configured and functional.
+
+---
+
 ## Purpose
 
 Execute comprehensive job searches across Indeed and Dice connectors, apply consistent scoring framework, and maintain application tracking. Ensure zero scoring drift across all conversations.
