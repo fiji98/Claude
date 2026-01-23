@@ -3,6 +3,11 @@
     "dice": {
       "type": "http",
       "url": "https://mcp.dice.com/mcp"
+    },
+    "jobspy": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/root/jobspy-mcp-server/src/index.js"]
     }
   }
 }
