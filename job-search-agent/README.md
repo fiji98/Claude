@@ -1,66 +1,116 @@
 # Job Search Agent
 
-A 3-layer autonomous agent architecture for intelligent job searching, classification, and role scoring.
+A 3-layer architecture agent for automated job searching, scoring, and classification.
 
-## Overview
+## Purpose
 
-The Job Search Agent automates the process of finding, classifying, and scoring job opportunities based on your preferences and criteria. It uses a hierarchical 3-layer architecture to separate concerns and enable modular, maintainable automation.
+Automate daily job searches across Indeed and Dice (with stubs for LinkedIn, Glassdoor, ZipRecruiter) for senior program management roles. Apply consistent weighted scoring to avoid "scoring drift" across conversations.
 
 ## Architecture
 
-The agent follows a 3-layer architecture pattern:
+### Layer 1: Directives (What to do)
+Markdown SOPs that define goals, inputs, tools, outputs, and edge cases:
+- `directives/daily_job_search.md` - Main search workflow
+- `directives/score_role.md` - Scoring framework (0-25 scale, weighted)
+- `directives/classify_role.md` - Classification thresholds and auto-skip rules
 
-### Layer 1: Directives (Strategy Layer)
-Contains high-level instructions and guidelines that define what the agent should do. These are human-readable markdown files that can be easily modified without touching code.
+### Layer 2: Orchestration (Decision making)
+Claude Code reads directives, makes intelligent routing decisions, calls execution scripts in the right order, handles errors, and generates final reports.
 
-- **daily_job_search.md** - Instructions for the daily job search routine
-- **score_role.md** - Criteria and methodology for scoring job opportunities
-- **classify_role.md** - Rules for classifying and categorizing job roles
+See: `ORCHESTRATION.md`
 
-### Layer 2: Orchestration (Control Layer)
-Coordinates the execution flow and manages how different directives are applied. See `ORCHESTRATION.md` for details on how the agent orchestrates tasks across the system.
+### Layer 3: Execution (Doing the work)
+Python scripts that handle deterministic operations:
+- Job searches via MCP connectors
+- Deduplication and filtering
+- Score calculation
+- Output formatting
 
-### Layer 3: Execution (Implementation Layer)
-Python scripts that implement the actual functionality. These scripts read directives from Layer 1 and execute tasks according to the orchestration rules from Layer 2.
+## Target Roles
 
-## Directory Structure
+- Senior Program Manager
+- Principal Program Manager
+- Director Program Management
+- Portfolio Manager
+- Product Manager (delivery-focused)
+- Transformation Lead
 
+**Compensation:** $180K+ (minimum)
+**Location:** Remote US or Hybrid Houston, TX
+
+## Scoring Framework
+
+5 weighted categories (0-5 scale each):
+1. **Leadership Alignment** (40%) - Cross-functional delivery leadership
+2. **Domain Overlap** (15%) - SaaS, modernization, enterprise systems
+3. **Technical Depth Match** (15%) - Delivery coordination vs. platform ownership
+4. **Culture/Org Fit** (15%) - Company maturity and structure alignment
+5. **Probability of Progress** (15%) - Background match and hiring likelihood
+
+**Total Score:** 0-25 scale
+- 22-25: Pursue Aggressively
+- 18-22: Selective Apply (Low Expectation)
+- <18: Skip
+
+**Critical Rule:** Always check past conversations before scoring. Same role = same score every time.
+
+## Usage
+
+In Claude Code, say:
 ```
-job-search-agent/
-├── directives/           # Layer 1: High-level instructions
-│   ├── daily_job_search.md
-│   ├── score_role.md
-│   └── classify_role.md
-├── execution/            # Layer 3: Python implementation scripts
-├── ORCHESTRATION.md      # Layer 2: Orchestration rules and flow
-└── README.md            # This file
+Run daily job search
 ```
 
-## Benefits of 3-Layer Architecture
+Claude will:
+1. Search 10 keywords across Indeed and Dice
+2. Deduplicate and filter by $180K+ compensation
+3. Check past scores for each role
+4. Score new roles using the framework
+5. Generate markdown report with pursue/skip recommendations
 
-1. **Separation of Concerns**: Strategy, control, and implementation are clearly separated
-2. **Maintainability**: Change directives without modifying code
-3. **Flexibility**: Easy to add new directives or modify existing ones
-4. **Clarity**: Human-readable directives make the agent's behavior transparent
-5. **Modularity**: Each layer can be developed and tested independently
+## Technical Platform Ownership Gate
 
-## Getting Started
+Roles with 2+ of these characteristics are capped at 14/25 and auto-skipped:
+1. Managing IT engineers directly
+2. Final authority on platform configuration
+3. Platform reliability/uptime accountability
+4. Day-one technical platform expertise required
+5. Hands-on technical implementation ownership
 
-1. Review and customize the directives in the `directives/` folder
-2. Read `ORCHESTRATION.md` to understand the execution flow
-3. Run the execution scripts from the `execution/` folder
+## Auto-Skip Criteria
 
-## Use Cases
+Regardless of score, skip if:
+- Sales/business development focus
+- HR operations/people enablement
+- Deep technical implementation
+- Security clearance required
+- Required certification not held
 
-- Automated daily job searches across multiple platforms
-- Intelligent filtering and classification of job postings
-- Scoring roles based on custom criteria (salary, location, tech stack, etc.)
-- Tracking and organizing job opportunities
-- Reducing time spent on manual job hunting
+## Files Overview
 
-## Next Steps
+**Directives:**
+- Daily search SOP with 10 target keywords
+- Locked scoring framework (never changes)
+- Classification rules and thresholds
 
-- [ ] Customize directives to match your job preferences
-- [ ] Set up execution environment
-- [ ] Configure job search platforms and APIs
-- [ ] Run your first automated job search
+**Execution Scripts:**
+- `search_indeed.py` - Indeed MCP connector wrapper
+- `search_dice.py` - Dice MCP connector wrapper
+- `search_*.py` (3 stubs) - Future connector placeholders
+- `deduplicate_results.py` - Consolidate and filter
+- `check_past_scores.py` - conversation_search wrapper
+- `gate_check.py` - Technical platform ownership detector
+- `calculate_score.py` - Weighted scoring math
+- `classify_role.py` - Apply thresholds and auto-skip
+- `format_output.py` - Generate markdown report
+
+## Setup
+
+No setup required beyond having Claude Code with Indeed and Dice MCP connectors enabled.
+
+## Extending
+
+To add new job boards:
+1. Create `execution/search_[source].py` following the pattern
+2. Update `directives/daily_job_search.md` to include new source
+3. Claude Code will automatically integrate it into the workflow

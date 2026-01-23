@@ -1,160 +1,133 @@
-# Daily Job Search Directive
+# Daily Job Search - Standard Operating Procedure
 
-## Purpose
-Define the strategy and parameters for automated daily job searches across multiple platforms.
+## Objective
+Execute comprehensive job searches across all available connectors, apply consistent scoring, maintain zero scoring drift across conversations.
 
-## Search Parameters
+## Target Parameters
 
-### Target Roles
-- Software Engineer
-- Senior Software Engineer
-- Full Stack Developer
-- Backend Engineer
-- Frontend Engineer
+### Compensation
+- **Minimum:** $180,000+ total compensation (base + bonus)
+- **Override:** Roles paying $225,000+ can override technical stretch concerns
 
-### Keywords to Include
-- Python
-- JavaScript / TypeScript
-- React
-- Node.js
-- AWS / Cloud
-- Microservices
-- API Development
+### Location
+- Remote US (primary)
+- Hybrid Houston, TX (secondary)
 
-### Keywords to Exclude
-- Intern
-- Junior (unless explicitly Senior)
-- Unpaid
-- Contract (if seeking full-time)
-- On-site only (if seeking remote)
+### Job Type
+- Full-time only
 
-## Search Locations
+### Posting Recency
+- **Indeed:** Last 72 hours when available
+- **Dice:** Last 7 days (closest available filter)
+- **LinkedIn:** Last 7 days (when connector available)
+- **Glassdoor:** Last 7 days (when connector available)
+- **ZipRecruiter:** Last 7 days (when connector available)
 
-### Primary Locations
-- Remote (US)
-- San Francisco, CA
-- New York, NY
-- Austin, TX
-- Seattle, WA
+## Target Keywords (Search ALL)
 
-### Location Preferences
-1. Fully remote preferred
-2. Hybrid acceptable if in primary location
-3. Relocation assistance required for non-primary locations
+Execute searches for each of these keywords across all available connectors:
 
-## Job Sources
+1. Senior Program Manager
+2. Principal Program Manager
+3. Director Program Management
+4. Portfolio Manager
+5. Portfolio Manager IT
+6. Product Manager
+7. Senior Product Manager
+8. Business Program Manager
+9. Operations Manager
+10. Transformation Lead
 
-### Platforms to Search
-1. **LinkedIn**
-   - Use "Easy Apply" filter
-   - Posted within last 24 hours
+## Execution Workflow
 
-2. **Indeed**
-   - Filter by date posted: Last 24 hours
-   - Filter by company ratings: 3.5+ stars
+### Step 1: Execute Searches
 
-3. **AngelList/Wellfound**
-   - Focus on Series A-C startups
-   - Equity compensation visible
+For each keyword in target list:
+- Run search on Indeed
+- Run search on Dice
+- Run search on LinkedIn when available
+- Run search on Glassdoor when available
+- Run search on ZipRecruiter when available
 
-4. **Company Career Pages** (Direct)
-   - List of target companies to check daily
-   - Often have exclusive postings
+### Step 2: Consolidate Results
 
-### Search Frequency
-- Execute: Once per day
-- Optimal time: 6:00 AM (catches postings from previous day)
-- Backup run: 6:00 PM (catches same-day postings)
+Combine all results from all sources:
+- Remove duplicate companies/roles (same company + similar title = duplicate)
+- Filter out roles below $180,000 threshold
+- Sort by posting date (newest first)
 
-## Filtering Rules
+### Step 3: Score Each Role
 
-### Must Have
-- Clear job description
-- Salary range posted OR company transparent about compensation
-- Technology stack listed
-- Job posted within last 48 hours
+For EVERY role, follow this process:
 
-### Nice to Have
-- Benefits information
-- Company culture description
-- Team size information
-- Growth opportunities mentioned
+**3a. Check Past Scores FIRST (CRITICAL - DO NOT SKIP)**
 
-### Auto-Reject Criteria
-- Job description is generic/template
-- No technology stack mentioned
-- "Rockstar" or "Ninja" in title (unless company culture assessment overrides)
-- Excessive qualifications (10+ years for non-senior roles)
-- Red flags in company reviews
+Use conversation_search with company name + role title
 
-## Data Collection
+**IF SCORE EXISTS:**
+- Use that exact score
+- Skip to classification
+- Mark as previously_scored: true
 
-### Required Fields to Extract
-- Job title
-- Company name
-- Location
-- Salary range (if available)
-- Job description
-- Required skills
-- Preferred skills
-- Application deadline (if stated)
-- Job posting date
-- Job URL
+**IF NO SCORE EXISTS:**
+- Proceed to 3b
 
-### Metadata to Track
-- Source platform
-- Date discovered
-- Search query that found it
-- Company size (if available)
-- Company funding stage (for startups)
+**3b. Gate Check - Technical Platform Ownership**
 
-## Output Format
+Check if role meets 2+ of these criteria:
+1. Managing IT engineers directly?
+2. Final authority on platform configuration/architecture?
+3. Platform reliability/uptime accountability?
+4. Day-one technical platform expertise required?
+5. Hands-on technical implementation ownership?
 
-### Daily Report Structure
-```
-Date: YYYY-MM-DD
-Total Jobs Found: X
-New Jobs (not seen before): Y
+**IF 2+ YES (Platform Ownership):**
+- Cap total score at 14/25
+- Mark as auto-skip
+- Skip to classification
 
-High Priority Jobs (score > 8.0): [count]
-Medium Priority Jobs (score 6.0-8.0): [count]
-Low Priority Jobs (score < 6.0): [count]
+**IF 0-1 YES:**
+- Proceed to 3c
 
-Top 10 Jobs:
-1. [Job Title] at [Company] - Score: X.X
-   - Location: ...
-   - Key Match: ...
-   - Apply Link: ...
+**3c. Calculate Score**
 
-2. [...]
-```
+Apply scoring framework from `score_role.md`:
+- Score each category 0-5
+- Apply weights (40%, 15%, 15%, 15%, 15%)
+- Generate total score (0-25 scale)
+- Provide reasoning for each category
 
-## Success Metrics
+### Step 4: Classify Roles
 
-### Quantity Metrics
-- Target: 10-30 new relevant jobs per day
-- If < 5: Expand search criteria
-- If > 50: Tighten filters
+Apply classification from `classify_role.md`:
+- **22-25:** Pursue Aggressively
+- **18-22:** Selective Apply (Low Expectation)
+- **Below 18:** Skip
 
-### Quality Metrics
-- At least 5 jobs with score > 7.0
-- At least 2 jobs from target companies
-- Less than 20% false positives (irrelevant jobs)
+Check auto-skip criteria even for roles scoring 18+
 
-## Schedule
+### Step 5: Generate Output
 
-### Daily Execution
-- Morning run: 6:00 AM local time
-- Evening run: 6:00 PM local time (optional)
+Create final report with:
+- NEW High-Priority Roles (20+) with full details
+- Roles Already Scored (from past conversations)
+- Current Top 5 to Pursue (all sources combined)
+- Roles Filtered Out (with counts and reasons)
+- Immediate Action Items (this week and next week)
 
-### Weekly Review
-- Sunday: Review and update search criteria
-- Analyze metrics from past week
-- Adjust keywords based on results
+## Success Criteria
 
-## Notes
+- All 10 keywords searched across all available connectors
+- Zero scoring drift (same role = same score every time)
+- Clear pursuit recommendations
+- Direct application links for all roles
+- Honest friction point assessment
 
-- Keep search criteria updated based on career goals
-- Adjust as you gain interviews/offers
-- Monitor for new job platforms emerging
-- Consider seasonal trends (hiring freezes, etc.)
+## Edge Cases
+
+- **No new roles found:** Report this clearly, don't force low-quality results
+- **Connector timeout/error:** Continue with available connectors, note which failed
+- **Duplicate roles across sources:** Keep the one with most detail, note all sources
+- **Scoring conflicts:** Past score always wins, never re-score
+- **Ambiguous compensation:** If can't determine from multiple fields, note as "Not listed"
+- **Borderline platform ownership:** When unsure, ask user or proceed with caution

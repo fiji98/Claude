@@ -1,222 +1,382 @@
-# Score Role Directive
+# Score Role - Scoring Framework
 
-## Purpose
-Define the scoring criteria and methodology for evaluating job opportunities on a scale of 0-10.
+## Objective
+Apply consistent, weighted scoring to all program management roles on a 0-25 scale to prevent scoring drift across conversations.
 
-## Scoring Framework
+## Critical Rule
+**NEVER re-score a role that has been scored in a past conversation.** Always check conversation history FIRST. If a score exists, use it exactly as-is.
 
-### Overall Score Calculation
+## Scoring Scale
+- Each category: 0-5 points
+- Total possible: 25 points (weighted sum)
+- Scoring is NOT linear - be critical and honest
+
+## Category 1: Leadership Alignment (Weight: 40%)
+
+**What This Measures:** How well the role matches cross-functional delivery leadership vs. technical platform ownership.
+
+### Scoring Criteria (0-5)
+
+**5 points - Perfect Alignment:**
+- Leading cross-functional delivery programs
+- No direct management of IT engineers
+- Coordinating between business, product, and engineering
+- Driving outcomes through influence, not technical authority
+- Clear separation from platform configuration/architecture decisions
+
+**4 points - Strong Alignment:**
+- Primarily delivery-focused with minor technical coordination
+- May collaborate closely with technical teams but doesn't own platform
+- Program oversight across multiple workstreams
+- Some technical understanding required but not hands-on
+
+**3 points - Moderate Alignment:**
+- Mixed delivery and technical responsibilities
+- May have some technical decision-making authority
+- Requires deeper technical expertise than preferred
+- Still fundamentally a delivery role
+
+**2 points - Weak Alignment:**
+- Heavily technical program management
+- Significant platform ownership responsibilities
+- More "IT Program Manager" than "Delivery Program Manager"
+- Requires hands-on technical skills
+
+**1 point - Minimal Alignment:**
+- Primarily technical platform role with program management aspects
+- Direct management of IT engineers likely
+- Final authority on technical architecture/configuration
+
+**0 points - No Alignment:**
+- Pure technical platform ownership
+- IT engineering management
+- No delivery program focus
+
+### Key Signals
+
+**Positive Signals (+points):**
+- "Cross-functional delivery"
+- "Program coordination"
+- "Business transformation"
+- "Stakeholder management"
+- "Delivery excellence"
+- "Portfolio management"
+
+**Negative Signals (-points):**
+- "Manage IT engineers"
+- "Platform architecture authority"
+- "System configuration"
+- "Technical implementation"
+- "Infrastructure ownership"
+- "Hands-on coding/scripting"
+
+## Category 2: Domain Overlap (Weight: 15%)
+
+**What This Measures:** Alignment with target domains (SaaS, modernization, enterprise systems).
+
+### Scoring Criteria (0-5)
+
+**5 points:**
+- SaaS platform modernization or transformation
+- Enterprise software delivery programs
+- Cloud migration/modernization initiatives
+- Digital transformation programs
+
+**4 points:**
+- Strong SaaS/enterprise focus with some tangential domains
+- Modern tech stack (cloud, APIs, microservices)
+- B2B software delivery
+
+**3 points:**
+- Mix of target domains and other areas
+- Some modernization aspects
+- Enterprise environment but not pure SaaS
+
+**2 points:**
+- Limited domain overlap
+- Traditional enterprise IT (non-SaaS)
+- Infrastructure-heavy vs. software delivery
+
+**1 point:**
+- Minimal overlap with target domains
+- Hardware, manufacturing, or non-software focus
+
+**0 points:**
+- No relevant domain overlap
+
+### Target Domains
+- SaaS platform delivery
+- Enterprise software modernization
+- Cloud transformation (AWS, Azure, GCP)
+- API/integration programs
+- Data platform modernization
+- DevOps/CICD transformation
+
+## Category 3: Technical Depth Match (Weight: 15%)
+
+**What This Measures:** How well the required technical depth matches background (delivery coordination, not platform ownership).
+
+### Scoring Criteria (0-5)
+
+**5 points - Perfect Technical Depth:**
+- Requires understanding of technical concepts to coordinate delivery
+- Can translate between business and engineering teams
+- No hands-on technical implementation required
+- Technical literacy, not technical expertise
+
+**4 points:**
+- Similar to 5 but with occasional technical depth needs
+- May need to review technical designs or architecture
+- Still primarily coordination-focused
+
+**3 points:**
+- Balanced technical and delivery focus
+- Some technical decision-making required
+- May need to dive deep occasionally
+
+**2 points:**
+- Heavy technical depth required
+- Regular hands-on technical work expected
+- More technical than preferred
+
+**1 point:**
+- Deep technical platform expertise required from day one
+- Hands-on implementation ownership
+- Technical specialist role
+
+**0 points:**
+- Pure technical role, no delivery coordination
+
+### Ideal Technical Depth
+- Understanding of: APIs, microservices, cloud platforms, CICD, Agile/Scrum
+- Can read and discuss technical architecture
+- Can identify technical risks and dependencies
+- Does NOT require: coding, platform configuration, infrastructure management
+
+## Category 4: Culture/Org Fit (Weight: 15%)
+
+**What This Measures:** Company maturity, structure, and cultural alignment.
+
+### Scoring Criteria (0-5)
+
+**5 points - Excellent Fit:**
+- Series B-D SaaS company (scaling but not too large)
+- Strong delivery culture and modern practices
+- Clear program management function
+- Good Glassdoor reviews (4.0+)
+- Collaborative, low-bureaucracy culture
+
+**4 points:**
+- Public SaaS company or late-stage startup
+- Established PM function
+- Good reputation
+- Some bureaucracy but manageable
+
+**3 points:**
+- Large enterprise with mixed culture
+- PM function exists but may be immature
+- Moderate bureaucracy
+- Neutral company reviews
+
+**2 points:**
+- Very large enterprise (20K+ employees)
+- Heavy bureaucracy
+- PM role unclear or undervalued
+- Mixed to negative reviews
+
+**1 point:**
+- Poor cultural fit
+- Chaos or dysfunction signals
+- PM not valued
+- Red flags in reviews
+
+**0 points:**
+- Clear culture misalignment
+- Toxic work environment signals
+
+### Fit Indicators
+
+**Positive:**
+- Modern tech company
+- Agile/DevOps culture
+- PM/PMO established
+- Work-life balance mentioned
+- Remote-friendly culture
+- Transparent communication
+
+**Negative:**
+- "Old school" IT culture
+- Command-and-control management
+- 24/7 on-call expectations
+- High turnover signals
+- Rigid processes
+
+## Category 5: Probability of Progress (Weight: 15%)
+
+**What This Measures:** Realistic assessment of getting past screening and advancing.
+
+### Scoring Criteria (0-5)
+
+**5 points - High Probability:**
+- Background matches 90%+ of requirements
+- No credential gaps (certs, clearances, etc.)
+- Experience level aligns perfectly
+- Domain/industry experience matches
+- Located in preferred geography or role is remote
+
+**4 points:**
+- Background matches 75-90% of requirements
+- Minor gaps that can be explained
+- Slightly under or over experience level
+- Strong transferable skills
+
+**3 points:**
+- Background matches 60-75% of requirements
+- Some gaps but generally qualified
+- May need to make a case for fit
+- Moderate stretch or under-match
+
+**2 points:**
+- Background matches 40-60% of requirements
+- Significant gaps to overcome
+- Notable stretch or under-match
+- May not pass initial ATS screening
+
+**1 point:**
+- Background matches 20-40% of requirements
+- Major gaps in experience or credentials
+- Very unlikely to progress
+
+**0 points:**
+- Clear disqualification (required cert, clearance, etc.)
+- Background mismatch is fundamental
+
+### Probability Factors
+
+**Increases Probability:**
+- Direct program management title history
+- Relevant domain experience
+- Appropriate seniority level
+- Clear background match
+- Location alignment
+- No credential gaps
+
+**Decreases Probability:**
+- Title mismatch (e.g., Product Manager vs Program Manager)
+- Domain shift required
+- Seniority mismatch
+- Geographic mismatch
+- Missing required certifications
+- Unusual background path
+
+## Calculating Final Score
+
+### Formula
 ```
-Total Score (0-10) = Weighted Average of All Categories
+Total Score (0-25) =
+  (Leadership Alignment × 0.40) +
+  (Domain Overlap × 0.15) +
+  (Technical Depth Match × 0.15) +
+  (Culture/Org Fit × 0.15) +
+  (Probability of Progress × 0.15)
 ```
 
-## Scoring Categories
+### Example Calculation
 
-### 1. Technical Match (Weight: 30%)
+**Role: Senior Program Manager at SaaSCo**
 
-**Primary Skills Match (15%)**
-- 10/10: All required skills present + strong in preferred skills
-- 8/10: All required skills, some preferred skills
-- 6/10: Most required skills (75%+)
-- 4/10: Some required skills (50-75%)
-- 2/10: Few required skills (25-50%)
-- 0/10: Minimal overlap (<25%)
+- Leadership Alignment: 4.5/5 (primarily delivery, minimal platform ownership)
+- Domain Overlap: 5/5 (SaaS modernization - perfect match)
+- Technical Depth Match: 4/5 (technical literacy required, not expertise)
+- Culture/Org Fit: 4/5 (Series C, good culture, established PM function)
+- Probability of Progress: 4/5 (strong background match, minor gaps)
 
-**Technology Stack Interest (15%)**
-Rate 0-10 based on:
-- Modern/cutting-edge technologies: +2
-- Technologies you want to learn: +2
-- Technologies you're expert in: +2
-- Legacy/outdated tech: -2
-- Tech you actively want to avoid: -4
+**Calculation:**
+```
+Total = (4.5 × 0.40) + (5 × 0.15) + (4 × 0.15) + (4 × 0.15) + (4 × 0.15)
+Total = 1.80 + 0.75 + 0.60 + 0.60 + 0.60
+Total = 4.35 × 5 = 21.75/25
+```
 
-### 2. Compensation (Weight: 25%)
+**Result: 21.75 → "Selective Apply (Low Expectation)"**
 
-**Salary Range (15%)**
-- 10/10: Above market rate for experience level (+20%)
-- 8/10: Market rate or slightly above (+10%)
-- 6/10: At market rate
-- 4/10: Slightly below market (-10%)
-- 2/10: Significantly below market (-20%+)
-- 0/10: No salary info or far below market
+## Scoring Guidelines
 
-**Benefits & Equity (10%)**
-- Excellent benefits package: +3
-- Standard benefits: +1.5
-- Minimal benefits: 0
-- Equity/stock options mentioned: +2
-- Bonus structure mentioned: +1.5
-- 401k match: +1
-- Unlimited PTO: +1.5
+### Be Honest and Critical
+- Don't inflate scores to feel better
+- Most roles should score 12-18
+- Scores 20+ are genuinely rare
+- Scores below 10 should be common for poor fits
 
-### 3. Location & Remote Policy (Weight: 15%)
+### Avoid Score Inflation Over Time
+- Use example scores as calibration
+- Review past scores to maintain consistency
+- Question scores that seem too high
+- Remember: 3/5 is "good" not "bad"
 
-**Location Score (10%)**
-- 10/10: Fully remote, any location
-- 8/10: Remote within country/timezone
-- 6/10: Hybrid in preferred location
-- 4/10: Hybrid in acceptable location
-- 2/10: On-site in preferred location
-- 0/10: On-site in non-preferred location
+### Document Your Reasoning
+For each category, provide 1-2 sentence justification:
+- What signals drove the score?
+- What trade-offs were considered?
+- What gaps or strengths are notable?
 
-**Work Flexibility (5%)**
-- Flexible hours mentioned: +3
-- Results-oriented culture: +2
-- Async-first communication: +2
-- Required core hours: -1
-- Strict 9-5: -2
+### Common Scoring Mistakes to Avoid
 
-### 4. Company & Culture (Weight: 15%)
+**Mistake 1: Scoring Too High**
+- "This seems interesting" → doesn't mean 5/5 leadership alignment
+- Be critical and honest
 
-**Company Stage & Stability (8%)**
-- Public company, stable: 7
-- Series C+, growing: 8
-- Series A-B, funded: 7
-- Early stage, well-funded: 6
-- Bootstrapped, profitable: 7
-- Startup, uncertain funding: 4
-- Company in decline: 2
+**Mistake 2: Not Checking Past Scores**
+- ALWAYS search conversation history first
+- Past score = gospel truth
 
-**Company Culture Indicators (7%)**
-- Strong engineering culture: +2
-- Good work-life balance mentioned: +2
-- Diversity & inclusion focus: +1.5
-- Learning & development budget: +1.5
-- Open source contributions: +1
-- Negative reviews/red flags: -3
-- High turnover indicators: -2
+**Mistake 3: Ignoring Technical Platform Ownership**
+- If 2+ ownership signals present, cap at 14/25
+- Don't score normally and then cap - the cap comes BEFORE detailed scoring
 
-### 5. Role & Growth (Weight: 10%)
+**Mistake 4: Over-weighting Compensation**
+- High pay doesn't override poor fit
+- $225K+ can override SOME technical concerns, not all
 
-**Role Level Appropriateness (5%)**
-- 10/10: Perfect level match for experience
-- 7/10: Slight stretch role (good challenge)
-- 5/10: Appropriate for current level
-- 3/10: Below experience level
-- 0/10: Significantly mismatched
-
-**Growth Opportunities (5%)**
-- Clear career progression path: +3
-- Mentorship mentioned: +2
-- Lead/architect opportunity: +2
-- Cross-functional exposure: +1.5
-- Learning new technologies: +1.5
-- Dead-end role indicators: -3
-
-### 6. Impact & Interesting Work (Weight: 5%)
-
-**Product/Mission Interest (3%)**
-- Highly interested in product/mission: 9-10
-- Somewhat interested: 6-7
-- Neutral: 5
-- Not very interested: 3-4
-- Actively disinterested: 0-2
-
-**Technical Challenge (2%)**
-- Highly complex/challenging work: +2
-- Moderate technical challenge: +1
-- Routine/maintenance work: 0
-- Boring/repetitive work: -1
-
-## Bonus/Penalty Modifiers
-
-### Bonus Points (Max +1.0 to total)
-- Target company/dream employer: +0.5
-- Strong employee referral: +0.3
-- Fast-growing company: +0.2
-- Excellent Glassdoor rating (4.5+): +0.2
-- Y Combinator or similar backing: +0.2
-- Recent significant funding round: +0.2
-
-### Penalty Points (Max -2.0 from total)
-- Poor Glassdoor reviews (<3.0): -0.5
-- Known for long hours/burnout: -0.5
-- Lack of transparency (salary, culture): -0.3
-- Multiple red flags in description: -0.5
-- Company legal/ethical issues: -1.0
+**Mistake 5: Hope-Based Scoring**
+- "Maybe they'd be flexible on X" → score what's written
+- Don't score based on what you hope the role could become
 
 ## Score Interpretation
 
-### Score Ranges
-- **9.0 - 10.0**: Dream job - Apply immediately, prioritize
-- **7.5 - 8.9**: Excellent match - Apply within 24 hours
-- **6.0 - 7.4**: Good opportunity - Apply within week
-- **4.5 - 5.9**: Moderate match - Consider if limited options
-- **3.0 - 4.4**: Weak match - Only if desperate
-- **0.0 - 2.9**: Poor match - Skip
+### 22-25: Pursue Aggressively
+- Top 5% of roles
+- Strong alignment across all categories
+- High probability of mutual fit
+- Prioritize application this week
+- Customize resume and cover letter
 
-### Action Items by Score
-- **Score ≥ 8.0**: Customize resume/cover letter, research company thoroughly
-- **Score 6.0-7.9**: Use standard tailored resume, brief research
-- **Score < 6.0**: Generic application or skip
+### 18-22: Selective Apply (Low Expectation)
+- Top 20% of roles
+- Good fit with some trade-offs
+- Worth applying but don't hold breath
+- Use standard tailored materials
+- Apply when time permits
 
-## Scoring Process
+### 14-17: Skip Unless Desperate
+- Moderate fit at best
+- Significant gaps or concerns
+- Only apply if job search is prolonged
+- Don't prioritize
 
-### Step-by-Step
-1. Read job description thoroughly
-2. Extract all relevant information
-3. Score each category independently
-4. Calculate weighted average
-5. Apply bonus/penalty modifiers
-6. Round to one decimal place
-7. Document reasoning for score
+### Below 14: Skip
+- Poor fit or auto-skip triggered
+- Not worth the time investment
+- Focus energy elsewhere
 
-### Missing Information Handling
-- If salary not listed: Use industry average for role/location
-- If benefits not mentioned: Assume standard package (5/10)
-- If remote policy unclear: Assume hybrid (5/10)
-- If company info scarce: Research Glassdoor/LinkedIn
+## Locked Framework Notice
 
-## Calibration
+**This scoring framework is intentionally locked and should NEVER be modified during scoring.**
 
-### Regular Review
-- Weekly: Review scores of jobs you applied to
-- Monthly: Adjust weights based on what matters in practice
-- After interviews: Re-score to see if initial score was accurate
+If you think a role deserves a different score than this framework produces:
+1. You're probably scoring too generously
+2. Re-read the framework criteria
+3. Check past similar roles for calibration
+4. Trust the framework, not your gut
 
-### Tuning
-- If getting too many low-quality matches: Raise minimum score threshold
-- If missing opportunities: Lower technical match weight
-- If interviews aren't aligning with scores: Recalibrate categories
-
-## Examples
-
-### Example 1: High Score (9.2)
-```
-Senior Backend Engineer at TechCorp
-- Tech Match: 9.5 (Python, AWS, microservices - all your strengths)
-- Compensation: 9.0 ($180k + equity, excellent benefits)
-- Location: 10.0 (Fully remote)
-- Company: 8.5 (Series C, strong culture, 4.6 Glassdoor)
-- Growth: 8.0 (Lead opportunities, clear path to Staff)
-- Impact: 9.0 (Interesting product, high technical challenge)
-- Bonus: +0.5 (Target company)
-```
-
-### Example 2: Medium Score (6.5)
-```
-Full Stack Developer at StartupXYZ
-- Tech Match: 7.0 (Some overlap, want to learn their stack)
-- Compensation: 5.0 (Market rate, unclear equity)
-- Location: 6.0 (Hybrid 3 days/week)
-- Company: 6.0 (Early stage, limited info)
-- Growth: 7.0 (Small team, lots of ownership)
-- Impact: 7.0 (Interesting problem space)
-```
-
-### Example 3: Low Score (3.2)
-```
-Junior Developer at BigCorp
-- Tech Match: 4.0 (Limited tech stack overlap)
-- Compensation: 2.0 (Below market rate)
-- Location: 2.0 (Full on-site, not preferred city)
-- Company: 5.0 (Stable but bureaucratic)
-- Growth: 2.0 (Below experience level)
-- Impact: 3.0 (Uninteresting work)
-```
-
-## Notes
-- Scoring is subjective - tune to your preferences
-- Weights should reflect your priorities
-- Re-evaluate criteria as career goals evolve
-- Trust your gut - if score seems off, adjust
+The entire purpose of this framework is to prevent scoring drift. The framework is the source of truth, not your intuition about any individual role.

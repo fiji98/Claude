@@ -1,404 +1,363 @@
-# Classify Role Directive
+# Classify Role - Classification and Auto-Skip Rules
 
-## Purpose
-Define classification rules for categorizing job opportunities to enable efficient filtering, organization, and prioritization.
+## Objective
+Apply consistent classification thresholds and auto-skip rules to prevent wasting time on poor-fit roles, regardless of score.
 
-## Primary Classification Dimensions
+## Classification Thresholds
 
-### 1. Role Type
+Based on total score (0-25 scale), classify each role into one of three categories:
 
-**Backend Engineer**
-- Keywords: backend, API, server-side, microservices, database
-- Tech: Python, Java, Go, Node.js, SQL, NoSQL
-- Focus: Server logic, data processing, system design
+### Tier 1: Pursue Aggressively (22-25 points)
 
-**Frontend Engineer**
-- Keywords: frontend, UI, user interface, web development
-- Tech: React, Vue, Angular, TypeScript, CSS, HTML
-- Focus: User experience, client-side logic, responsive design
+**Characteristics:**
+- Top 5% of all roles
+- Strong alignment across all scoring categories
+- High probability of mutual fit
+- Worth significant time investment
 
-**Full Stack Engineer**
-- Keywords: full stack, full-stack, end-to-end
-- Tech: Both frontend and backend technologies
-- Focus: Entire application stack
+**Action Items:**
+- Customize resume for the role
+- Write tailored cover letter
+- Research company thoroughly
+- Apply within 24-48 hours
+- Set up job alerts for company
+- Check for internal referrals/connections
 
-**DevOps/SRE**
-- Keywords: DevOps, SRE, infrastructure, platform, reliability
-- Tech: Kubernetes, Docker, Terraform, CI/CD, monitoring
-- Focus: Infrastructure, deployment, reliability, automation
+**Time Investment:** 2-3 hours per application
 
-**Data Engineer**
-- Keywords: data engineering, ETL, data pipeline, data warehouse
-- Tech: Spark, Airflow, Kafka, SQL, data modeling
-- Focus: Data infrastructure, pipelines, warehousing
+### Tier 2: Selective Apply - Low Expectation (18-22 points)
 
-**Machine Learning Engineer**
-- Keywords: ML, machine learning, AI, deep learning, NLP
-- Tech: TensorFlow, PyTorch, scikit-learn, model deployment
-- Focus: ML models, training, inference, MLOps
+**Characteristics:**
+- Top 20% of roles
+- Good fit with some trade-offs or gaps
+- Worth applying but manage expectations
+- Moderate time investment justified
 
-**Mobile Engineer**
-- Keywords: mobile, iOS, Android, React Native, Flutter
-- Tech: Swift, Kotlin, React Native, Flutter
-- Focus: Mobile applications
+**Action Items:**
+- Use standard tailored resume
+- Brief company research
+- Apply within 1 week
+- Standard application materials
 
-**Other/Specialized**
-- Any role not fitting above categories
-- Examples: Security Engineer, QA Engineer, Engineering Manager
+**Time Investment:** 30-60 minutes per application
 
-### 2. Seniority Level
+### Tier 3: Skip (Below 18 points)
 
-**Entry Level**
-- Keywords: entry, graduate, 0-2 years, new grad
-- Experience: 0-2 years
-- Autonomy: Low, needs guidance
+**Characteristics:**
+- Below threshold for time investment
+- Significant gaps or misalignment
+- Better opportunities likely exist
+- Not worth pursuing
 
-**Mid Level**
-- Keywords: mid-level, 2-5 years, engineer II
-- Experience: 2-5 years
-- Autonomy: Moderate, can work independently on features
+**Action Items:**
+- Archive for future reference
+- No application unless job search exceeds 6 months
 
-**Senior**
-- Keywords: senior, 5-8 years, engineer III, technical lead
-- Experience: 5-8 years
-- Autonomy: High, can lead features and mentor
+**Time Investment:** 0 minutes
 
-**Staff/Principal**
-- Keywords: staff, principal, architect, 8+ years
-- Experience: 8+ years
-- Autonomy: Very high, strategic technical decisions
+## Auto-Skip Criteria
 
-**Leadership/Management**
-- Keywords: manager, director, VP, head of engineering
-- Experience: Varies
-- Focus: People management, team leadership
+**CRITICAL:** Even if a role scores 18+, automatically skip if ANY of these criteria are met.
 
-### 3. Company Type
+### Auto-Skip #1: Sales/Business Development Focus
 
-**Startup (Early Stage)**
-- Indicators: Seed to Series A, <50 employees
-- Characteristics: High risk, high potential equity value
-- Environment: Fast-paced, wearing multiple hats
+**Triggers:**
+- Primary focus on sales enablement
+- Revenue operations role
+- Business development program management
+- Pre-sales or post-sales technical program management
+- "GTM" (Go-to-market) is primary focus
 
-**Startup (Growth Stage)**
-- Indicators: Series B-C, 50-500 employees
-- Characteristics: Scaling, more structure than early stage
-- Environment: Fast growth, still evolving processes
+**Why Skip:**
+- Fundamentally different skillset
+- Not delivery-focused
+- Compensation tied to sales performance
 
-**Mid-Size Company**
-- Indicators: 500-5000 employees, may be profitable or late-stage
-- Characteristics: Established processes, moderate stability
-- Environment: Balance of innovation and structure
+**Example Titles to Skip:**
+- "Sales Operations Program Manager"
+- "Revenue Program Manager"
+- "GTM Program Manager" (unless clearly product delivery)
+- "Partner Program Manager" (business development)
 
-**Large Enterprise**
-- Indicators: 5000+ employees, publicly traded or established
-- Characteristics: High stability, extensive resources
-- Environment: More bureaucracy, specialized roles
+### Auto-Skip #2: HR Operations/People Enablement
 
-**Consultancy/Agency**
-- Indicators: Client work, project-based
-- Characteristics: Varied projects, multiple clients
-- Environment: Fast context switching, diverse work
+**Triggers:**
+- Primary focus on HR systems or processes
+- Talent operations
+- People program management
+- Internal employee-facing systems (not product)
+- HRIS implementation
 
-### 4. Work Location Type
+**Why Skip:**
+- Different domain expertise required
+- Limited technical program focus
+- Not software delivery
 
-**Fully Remote**
-- Can work from anywhere
-- No office requirement
-- Async-first communication
+**Example Titles to Skip:**
+- "People Operations Program Manager"
+- "Talent Program Manager"
+- "HR Systems Program Manager"
+- "Employee Experience Program Manager"
 
-**Remote-First**
-- Primarily remote with optional office access
-- Office available but not required
-- Remote is the default
+### Auto-Skip #3: Deep Technical Implementation
 
-**Hybrid**
-- Mix of remote and office
-- Typically 2-3 days in office
-- Office requirement exists
+**Triggers:**
+- Hands-on coding or scripting required daily
+- Infrastructure as Code (IaC) primary responsibility
+- System administration duties
+- Direct platform configuration ownership
+- "DevOps Engineer" with program management label
 
-**Office-First/On-Site**
-- Primarily or entirely in office
-- Remote days minimal or by exception
-- In-person is the default
+**Why Skip:**
+- Too technical for background
+- Not delivery coordination
+- Requires daily hands-on technical work
 
-**Flexible/Negotiable**
-- Policy not clearly stated
-- May be negotiable
-- Unclear requirements
+**Example Titles to Skip:**
+- "Technical Program Manager - Platform Engineering" (if hands-on)
+- "DevOps Program Manager" (if infrastructure-focused)
+- "Site Reliability Program Manager" (if on-call rotation)
 
-### 5. Employment Type
+### Auto-Skip #4: Security Clearance Required
 
-**Full-Time**
-- Standard employment
-- Benefits included
-- Long-term position
+**Triggers:**
+- Active security clearance required
+- TS/SCI clearance mentioned
+- Government/defense contractor role requiring clearance
+- "Must have clearance" in requirements
 
-**Contract**
-- Fixed-term or project-based
-- Typically W2 or corp-to-corp
-- Limited or no benefits
+**Why Skip:**
+- Don't have clearance
+- Can't start without it
+- Process takes 6-12 months
 
-**Part-Time**
-- Less than full-time hours
-- May or may not include benefits
-- Reduced time commitment
+**Example Phrases to Skip:**
+- "Active TS/SCI required"
+- "Must possess Secret clearance"
+- "Clearance required to start"
 
-**Internship**
-- Temporary, learning-focused
-- Often for students/recent grads
-- Fixed duration
+### Auto-Skip #5: Required Certification Not Held
 
-### 6. Domain/Industry
+**Triggers:**
+- PMP certification listed as "required" (not preferred)
+- Specific vendor certification required (e.g., AWS Certified Solutions Architect)
+- Industry-specific certification required (e.g., CISSP for security)
+- "Must have" language around certifications
 
-**Enterprise Software**
-- B2B SaaS, enterprise tools
-- Examples: CRM, project management, analytics
+**Why Skip:**
+- Can't meet hard requirement
+- Likely ATS filter
+- Indicates inflexible hiring process
 
-**Consumer/Social**
-- B2C products, social platforms
-- Examples: Social media, entertainment, lifestyle apps
+**Note:** If certification is "preferred" or "nice to have," do NOT auto-skip.
 
-**Fintech**
-- Financial technology
-- Examples: Payments, banking, investing, crypto
+### Auto-Skip #6: Geographic Constraint Violation
 
-**Healthcare/Biotech**
-- Health tech, medical software
-- Examples: EHR, telemedicine, health tracking
+**Triggers:**
+- On-site required in non-target location
+- No remote option
+- Location not "Remote US" or "Houston, TX"
+- Relocation required with no assistance
 
-**E-commerce/Marketplace**
-- Online retail, marketplaces
-- Examples: Shopping platforms, peer-to-peer markets
+**Why Skip:**
+- Can't/won't relocate
+- Not worth commute or move
+- Better remote options exist
 
-**Gaming**
-- Video games, game platforms
-- Examples: Game studios, game engines
+**Exception:** If compensation is $225K+ and role is otherwise perfect (23+), ask user before auto-skipping.
 
-**Developer Tools**
-- Tools for developers
-- Examples: IDEs, DevOps tools, APIs
+## Technical Platform Ownership Gate
 
-**Infrastructure/Cloud**
-- Cloud services, infrastructure
-- Examples: Cloud providers, hosting, CDN
+**Special Classification:** Roles triggering this gate are capped at 14/25 and automatically skip.
 
-**EdTech**
-- Education technology
-- Examples: Learning platforms, course management
+### Gate Triggers (2+ YES = Cap at 14/25)
 
-**Other**
-- Industries not listed above
+1. **Managing IT Engineers Directly**
+   - Direct reports are software engineers, SREs, or DevOps engineers
+   - "Build and lead the platform engineering team"
+   - People management of technical staff
 
-## Secondary Tags
+2. **Final Authority on Platform Configuration/Architecture**
+   - "Own the technical architecture"
+   - Final decision-maker on platform design
+   - "Responsible for platform strategy"
 
-### Technology Tags
-Apply all relevant tags:
-- `python`, `javascript`, `typescript`, `java`, `go`, `rust`, etc.
-- `react`, `vue`, `angular`, `node`, `django`, `flask`, etc.
-- `aws`, `gcp`, `azure`, `kubernetes`, `docker`, etc.
-- `sql`, `postgresql`, `mongodb`, `redis`, etc.
+3. **Platform Reliability/Uptime Accountability**
+   - On-call rotation for platform issues
+   - SLAs/SLOs are your metrics
+   - "Ensure 99.9% uptime"
 
-### Special Characteristics
-- `high-growth`: Rapidly growing company
-- `well-funded`: Recently raised significant funding
-- `remote-friendly`: Strong remote culture
-- `open-source`: Company contributes to OSS
-- `diverse-team`: Explicitly mentions diversity
-- `learning-focused`: Emphasizes learning/development
-- `equity-heavy`: Significant equity component
-- `competitive-comp`: Above-market compensation
-- `flexible-hours`: Flexible schedule mentioned
-- `good-wlb`: Work-life balance emphasized
+4. **Day-One Technical Platform Expertise Required**
+   - "Must have deep experience with Kubernetes"
+   - "Expert-level AWS/Azure/GCP knowledge required"
+   - "Hands-on Docker/Terraform experience required"
 
-### Warning Tags
-- `red-flag-culture`: Culture concerns from reviews
-- `red-flag-comp`: Compensation concerns
-- `red-flag-description`: Vague or problematic job description
-- `high-turnover`: Evidence of high employee turnover
-- `unrealistic-expectations`: Excessive requirements
-- `buzzword-heavy`: Over-reliance on buzzwords
+5. **Hands-On Technical Implementation Ownership**
+   - Write IaC code regularly
+   - Configure CI/CD pipelines directly
+   - "Roll up sleeves and implement solutions"
 
-## Classification Rules
+### How to Apply Gate
 
-### Multi-Classification
-- A role can have multiple primary classifications
-- Example: "Full Stack Engineer" → Both `frontend` and `backend`
-- Example: "Senior ML Engineer" → `machine-learning` + `senior`
+1. Read job description carefully
+2. Count YES answers to the 5 criteria
+3. If 2+ YES: Cap score at 14/25, mark as "Technical Platform Ownership," auto-skip
+4. If 0-1 YES: Proceed with normal scoring
 
-### Ambiguity Resolution
-- If role type is unclear, default to most general category
-- If seniority is unclear from title, infer from years of experience
-- If company type is unclear, research company on LinkedIn/Crunchbase
+### Borderline Cases
 
-### Required vs. Optional Classifications
-**Required** (Must classify):
-- Role Type
-- Seniority Level
-- Company Type
-- Work Location Type
-- Employment Type
+If unsure whether a criterion is met:
+- Look for intensity signals ("primary responsibility," "day-to-day," "hands-on")
+- Weak signals ("may occasionally," "work with," "coordinate") = NO
+- Strong signals ("own," "responsible for," "manage team of") = YES
+- When in doubt, ask user
 
-**Optional** (Classify if information available):
-- Domain/Industry
-- Technology Tags
-- Special Characteristics
-- Warning Tags
+## Classification Output Format
 
-## Classification Process
+For each role, output classification in this format:
 
-### Step 1: Extract Signals
-- Read job title
-- Read job description
-- Extract required skills
-- Note company name
-
-### Step 2: Primary Classification
-- Classify role type based on keywords and responsibilities
-- Determine seniority from title and experience requirements
-- Research company to determine company type
-- Identify work location policy
-- Confirm employment type
-
-### Step 3: Add Tags
-- Add all relevant technology tags
-- Add special characteristic tags based on description
-- Add warning tags if red flags identified
-
-### Step 4: Validate
-- Ensure all required classifications are present
-- Check for contradictions
-- Verify classification makes sense holistically
-
-## Output Format
-
-```json
-{
-  "role_type": ["backend", "full-stack"],
-  "seniority": "senior",
-  "company_type": "startup-growth",
-  "work_location": "fully-remote",
-  "employment_type": "full-time",
-  "domain": "fintech",
-  "tech_tags": ["python", "react", "aws", "postgresql"],
-  "special_tags": ["high-growth", "well-funded", "competitive-comp"],
-  "warning_tags": []
-}
+```markdown
+**[Company Name] - [Role Title]**
+- **Score:** X.X/25
+- **Classification:** [Tier 1 / Tier 2 / Tier 3]
+- **Auto-Skip:** [None / Reason]
+- **Action:** [Pursue Aggressively / Apply with low expectation / Skip]
 ```
 
-## Filtering Rules
+### Example Classifications
 
-### Auto-Include Criteria
-- `seniority` matches target level (senior)
-- `work_location` is `fully-remote` or `remote-first`
-- `role_type` matches interests
-- No critical `warning_tags`
-
-### Auto-Exclude Criteria
-- `seniority` = `entry-level` (if seeking senior roles)
-- `work_location` = `office-first` AND not in preferred city
-- `employment_type` = `contract` OR `internship` (if seeking full-time)
-- Has `red-flag-culture` or `red-flag-comp` warning tags
-- Required technologies completely mismatched
-
-### Maybe-Include Criteria
-- One warning tag but otherwise good match
-- Seniority slightly mismatched but interesting role
-- Hybrid role in preferred location
-- Some technology overlap but not complete
-
-## Classification Quality Metrics
-
-### Accuracy
-- Target: 95%+ accurate primary classifications
-- Validate by manual spot-checks
-- Re-classify if initial classification was wrong
-
-### Completeness
-- Target: 100% of required fields populated
-- Target: 80%+ of optional fields populated
-- Track missing data to improve extraction
-
-### Consistency
-- Same role types should be classified similarly
-- Use classification history to improve consistency
-- Regular audits of classification decisions
-
-## Maintenance
-
-### Weekly
-- Review classifications from past week
-- Identify misclassified roles
-- Update rules if patterns emerge
-
-### Monthly
-- Analyze distribution of classifications
-- Adjust filters if too many/few jobs getting through
-- Update technology tags with new frameworks
-
-### Quarterly
-- Review entire classification taxonomy
-- Add new categories if needed
-- Remove unused categories
-- Update based on job market trends
-
-## Examples
-
-### Example 1: Clear Classification
-```
-Title: Senior Backend Engineer
-Company: FinanceApp (Series B, 150 employees)
-Location: Remote (US)
-Description: Build scalable APIs using Python/Django...
-
-Classification:
-- role_type: ["backend"]
-- seniority: "senior"
-- company_type: "startup-growth"
-- work_location: "fully-remote"
-- employment_type: "full-time"
-- domain: "fintech"
-- tech_tags: ["python", "django", "aws"]
+**Example 1: High Score, No Auto-Skip**
+```markdown
+**DataCo - Senior Program Manager, Cloud Transformation**
+- **Score:** 23.5/25
+- **Classification:** Tier 1 (Pursue Aggressively)
+- **Auto-Skip:** None
+- **Action:** Pursue Aggressively - Customize resume, apply within 24h
 ```
 
-### Example 2: Ambiguous Classification
-```
-Title: Software Engineer
-Company: TechCorp
-Location: Hybrid
-Description: Work on our platform using modern technologies...
-
-Classification:
-- role_type: ["full-stack"]  # Generic title, assume full-stack
-- seniority: "mid-level"     # No indicators, default to mid
-- company_type: "mid-size"   # Research shows 2000 employees
-- work_location: "hybrid"
-- employment_type: "full-time"
-- domain: "enterprise-software"
-- tech_tags: []              # No specific tech mentioned
-- warning_tags: ["red-flag-description"]  # Too vague
+**Example 2: High Score, Auto-Skip Triggered**
+```markdown
+**SecurityCorp - Principal Program Manager, Federal Programs**
+- **Score:** 21.0/25
+- **Classification:** Would be Tier 1, but auto-skip triggered
+- **Auto-Skip:** Security clearance required (TS/SCI)
+- **Action:** Skip - Cannot meet clearance requirement
 ```
 
-### Example 3: Multiple Classifications
-```
-Title: Staff Full Stack Engineer (ML Focus)
-Company: AIStartup
-Location: Remote
-Description: Lead development of ML-powered features...
-
-Classification:
-- role_type: ["full-stack", "machine-learning"]
-- seniority: "staff"
-- company_type: "startup-early"
-- work_location: "fully-remote"
-- employment_type: "full-time"
-- domain: "enterprise-software"
-- tech_tags: ["python", "react", "tensorflow", "aws"]
-- special_tags: ["well-funded", "high-growth"]
+**Example 3: Moderate Score, Technical Platform Gate**
+```markdown
+**TechStartup - Program Manager, Platform Engineering**
+- **Score:** 14/25 (capped due to technical platform ownership)
+- **Classification:** Tier 3 (Skip)
+- **Auto-Skip:** Technical Platform Ownership (3 criteria met)
+- **Action:** Skip - Too technical, platform ownership focus
 ```
 
-## Notes
-- Classification enables smart filtering and prioritization
-- Good classification improves job search efficiency significantly
-- Tune rules based on false positives/negatives
-- Keep taxonomy updated with market trends
+**Example 4: Low Score**
+```markdown
+**SalesCo - GTM Program Manager**
+- **Score:** 16.5/25
+- **Classification:** Tier 3 (Skip)
+- **Auto-Skip:** Sales/BD focus
+- **Action:** Skip - Sales enablement focus, not delivery
+```
+
+## Special Case: $225K+ Compensation Override
+
+If a role meets ALL of these conditions:
+1. Total compensation ≥ $225,000
+2. Score would be 20+ without technical platform ownership gate
+3. Only 2 platform ownership criteria met (borderline)
+4. Remote US or Houston location
+
+**Action:** Flag for user review before auto-skipping.
+
+**Output:**
+```markdown
+**HighPayCo - Senior Program Manager**
+- **Score:** 14/25 (capped, but see note)
+- **Classification:** Tier 3, but compensation override candidate
+- **Auto-Skip:** Technical Platform Ownership (2 criteria met - borderline)
+- **Compensation:** $235,000
+- **Action:** ASK USER - High comp may justify technical stretch
+```
+
+## Classification Consistency
+
+### Rules for Consistency
+
+1. **Same Role, Same Classification**
+   - If you've classified this company/role before, use same classification
+   - Check conversation history
+
+2. **Similar Roles, Similar Classification**
+   - Use past similar roles as calibration
+   - "Senior PM at SaaS company" should classify consistently
+
+3. **Don't Override Auto-Skip**
+   - Auto-skip criteria are absolute
+   - Even 25/25 score gets skipped if security clearance required
+
+4. **Trust the Thresholds**
+   - Don't bump 17.9 to 18 to change classification
+   - Thresholds are intentionally firm
+
+## Weekly Classification Review
+
+Every Sunday, review past week's classifications:
+
+1. **Distribution Check**
+   - Tier 1: Should be ~5% of total roles
+   - Tier 2: Should be ~15% of total roles
+   - Tier 3: Should be ~80% of total roles
+
+2. **Auto-Skip Frequency**
+   - Track which auto-skip criteria trigger most often
+   - Adjust search keywords if too many auto-skips
+
+3. **Gate Check Accuracy**
+   - Review borderline platform ownership calls
+   - Calibrate understanding of criteria
+
+## Edge Cases
+
+### Edge Case 1: Role Description Too Vague
+
+If you cannot determine score or classification:
+- Request more information from user
+- Check company website for details
+- If still unclear, classify as Tier 3 (Skip) - "Insufficient information"
+
+### Edge Case 2: Conflicting Signals
+
+If role has both strong positive and strong negative signals:
+- Trust the scoring framework
+- Don't inflate score due to excitement about positive signals
+- Score each category independently
+- Let the math determine classification
+
+### Edge Case 3: Internal Referral for Low-Scoring Role
+
+If someone offers a referral for a Tier 3 role:
+- Classification doesn't change
+- But may be worth applying anyway (referral changes probability)
+- Note: "Tier 3, but referral available - ask user"
+
+### Edge Case 4: Dream Company, Wrong Role
+
+If it's a target company but role scores Tier 3:
+- Don't inflate score
+- Classify honestly
+- Note: "Tier 3, but monitor company for better-fit roles"
+- Set up company job alerts
+
+## Remember
+
+**Classification is about resource allocation, not judgment.**
+
+- Tier 3 doesn't mean it's a "bad role"
+- It means it's not a good fit for YOU
+- Focus energy on Tier 1-2 roles
+- Don't waste time on poor fits
+
+**The goal: Maximize ROI on application time.**
