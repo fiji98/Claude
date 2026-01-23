@@ -1,166 +1,137 @@
-# Role Scoring Framework - Standard Operating Procedure
+# Job Evaluation and Scoring - SKILL.md
 
-## Objective
-Apply consistent, weighted scoring to evaluate job fit. Maintain absolute consistency across all conversations.
+## Purpose
 
-## CRITICAL RULE - NEVER VIOLATE
-Before scoring ANY role:
-1. Run conversation_search with company name + role title
-2. **IF SCORE EXISTS:** Use that exact score (do NOT re-evaluate)
-3. **IF NO SCORE EXISTS:** Apply framework below
+Consistently evaluate and score job opportunities using a weighted framework. Track evaluations across conversations to avoid re-scoring the same role unless the scoring method has changed.
 
-## Scoring Framework (LOCKED - NO DEVIATIONS)
+## Core Documents
 
-### Category 1: Leadership Alignment (40% weight)
-**Score 0-5, then multiply by 0.40**
+- Resume: /mnt/project/Cody_Moore_Resume.docx (for context on background)
+- STAR Stories: /mnt/project/Cody_Moore_Final_Reflection_and_STAR_Stories.pdf (for capability verification)
 
-Evaluate:
-- Cross-functional delivery leadership (not just task coordination)
-- Program-level ownership (not just project execution)
+## Scoring Framework (NEVER DEVIATE)
+
+### Categories and Weights
+
+1. Leadership Alignment (0-5 scale, 40% weight)
+- Cross-functional leadership, direction setting, program-level ownership
 - Senior judgment and strategic clarity
-- Organizational leverage through delivery leadership
-- Direction-setting authority
+- Can be individual contributor OR team leadership role
+1. Domain Overlap (0-5 scale, 15% weight)
+- SaaS, modernization, enterprise systems, research, operations, B2B tech
+- Smaller/non-enterprise companies acceptable if stable and mature
+1. Technical Depth Match (0-5 scale, 15% weight)
+- Delivery and systems thinking vs. deep engineering/infrastructure
+- CRITICAL: Technical platform ownership roles = max 14/25 total score
+1. Culture/Organizational Fit (0-5 scale, 15% weight)
+- Company maturity, pace, structure, leadership style alignment
+- Includes company size/stability assessment
+1. Probability of Progress (0-5 scale, 15% weight)
+- Hiring patterns, applicant volume, background alignment
 
-**Scoring Guide:**
-- **5:** Senior leadership role, clear strategic authority, cross-functional coordination
-- **4:** Strong program ownership, some strategic input, coordination authority
-- **3:** Program management with moderate leadership, some cross-functional work
-- **2:** Mostly project execution, limited leadership scope
-- **1:** Task coordination, minimal leadership responsibility
-- **0:** No leadership component
+### Scoring Scale
 
-**Red Flags (cap at 2/5):**
-- "Coordinator" or "Specialist" titles without clear leadership
-- Purely tactical execution roles
-- Support/enablement focus without delivery ownership
+- 22-25: Pursue Aggressively (delivery leadership roles)
+- 18-22: Selective Apply (Low Expectation) - capable fit with friction
+- Below 18: Skip - not worth the time
 
-### Category 2: Domain Overlap (15% weight)
-**Score 0-5, then multiply by 0.15**
+### Critical Rules
 
-Evaluate:
-- SaaS, modernization, enterprise systems experience relevance
-- Research, operations, B2B tech alignment
-- Internal IT delivery vs. external consulting
+- Delivery leadership roles: No ceiling
+- Technical platform ownership: Hard cap at 14/25 regardless of other factors
+- Product Manager roles: Acceptable only when emphasizing delivery coordination/stakeholder alignment, NOT product vision or feature ownership
+- Overqualification: Treat as a fit signal, not a penalty
+- Compensation override: Roles paying $225K+ can override technical stretch concerns
+- Score each category independently: No shortcuts or averaging
 
-**Scoring Guide:**
-- **5:** Direct domain match (enterprise IT, SaaS modernization, B2B tech)
-- **4:** Strong adjacent domain (fintech, health tech, enterprise software)
-- **3:** Moderate domain overlap (tech-enabled services, operations tech)
-- **2:** Weak domain connection (consumer-only, non-tech)
-- **1:** Minimal domain relevance
-- **0:** Completely unrelated domain
+## Workflow
 
-**Penalties:**
-- **-2 points:** Professional services consulting / billable hours model
-- **-1 point:** Pure B2C focus (unless also has B2B component)
+### Step 1: Check Past Conversations FIRST
 
-### Category 3: Technical Depth Match (15% weight)
-**Score 0-5, then multiply by 0.15**
+Before scoring ANY role:
 
-Evaluate:
-- Delivery coordination and systems thinking (good fit)
-- vs. Deep engineering/infrastructure ownership (poor fit)
-- vs. Technical platform ownership (automatic cap at 14/25 total)
+1. Use conversation_search tool with: "[Company Name] [Role Title]"
+1. If score exists AND scoring method unchanged then use that exact score
+1. If score exists BUT scoring method changed then re-score and note the change
+1. If no score exists then proceed to Step 2
 
-**Scoring Guide:**
-- **5:** Pure delivery leadership, no hands-on technical requirement
-- **4:** Delivery leadership with light technical context (tools user, not owner)
-- **3:** Balanced delivery + technical understanding
-- **2:** Significant hands-on technical work expected
-- **1:** Deep technical implementation focus
-- **0:** Pure engineering/infrastructure role
+### Step 2: Score the Role
 
-**GATE CHECK - Technical Platform Ownership:**
-If 2+ of these are TRUE, the role is **capped at 14/25 total** and automatically skipped:
+For each category:
 
-1. Managing IT engineers directly?
-2. Final authority on platform configuration/architecture?
-3. Platform reliability/uptime accountability?
-4. Day-one technical platform expertise required?
-5. Hands-on technical implementation ownership?
+- Assign 0-5 score with brief reasoning
+- Apply weight percentage
+- Show calculation
 
-### Category 4: Culture / Organizational Fit (15% weight)
-**Score 0-5, then multiply by 0.15**
+Example:
+Leadership Alignment: 4/5 x 40% = 1.6 - Strong program ownership, cross-functional coordination
+Domain Overlap: 3/5 x 15% = 0.45 - Enterprise systems, less SaaS
+Technical Depth Match: 4/5 x 15% = 0.6 - Delivery focus, not platform ownership
+Culture/Org Fit: 3/5 x 15% = 0.45 - Mid-size, moderate bureaucracy
+Probability of Progress: 4/5 x 15% = 0.6 - Background aligns, reasonable competition
 
-Evaluate:
-- Company maturity and structure
-- Pace and organizational stability
-- Leadership style alignment
-- Bureaucracy tolerance
+TOTAL: 20.7/25
 
-**Scoring Guide:**
-- **5:** Established enterprise, clear structure, stable pace, values clarity
-- **4:** Mid-size with structure, growing but stable
-- **3:** Scale-up phase, moderate structure, faster pace
-- **2:** Early-stage startup, high ambiguity, rapid change
-- **1:** Chaotic environment, constant pivots
-- **0:** Complete misalignment (pure chaos or toxic culture signals)
+### Step 3: Provide Summary Analysis
 
-**Positive Signals:**
-- Clear org structure
-- Defined processes
-- Emphasis on planning and governance
-- Stakeholder management focus
+Keep it concise:
 
-**Negative Signals:**
-- "Move fast and break things" culture
-- "Wear many hats" = no role clarity
-- Constant pivots/reorgs
-- "Scrappy startup" language
+- Key Strengths: 3-4 bullets
+- Friction Points: 2-3 bullets
+- Recommendation: Pursue Aggressively / Selective Apply (Low Expectation) / Skip
 
-### Category 5: Probability of Progress (15% weight)
-**Score 0-5, then multiply by 0.15**
+## Output Format
 
-Evaluate:
-- Background alignment with requirements
-- Experience level match (not over/under qualified)
-- Hiring pattern indicators
-- Competition level
+## [Company Name] - [Role Title]
 
-**Scoring Guide:**
-- **5:** Background perfectly aligns, clear path to interview
-- **4:** Strong alignment, minor gaps that can be bridged
-- **3:** Reasonable fit, some stretch areas
-- **2:** Significant gaps, low probability
-- **1:** Major misalignment, very unlikely
-- **0:** No realistic path forward
+Score: X/25 | Recommendation: [Pursue Aggressively / Selective Apply / Skip]
 
-**Automatic Blockers (score 0/5):**
-- Security clearance required (unless Cody is eligible)
-- Specific certification required that Cody doesn't have
-- Geographic requirement that can't be met
+Breakdown:
 
-**Penalties:**
-- **-1 point:** "Unicorn" job description (10+ years in 5 different specialized areas)
-- **-1 point:** Posted 30+ days ago (role may be filled or stale)
+- Leadership Alignment: X/5 x 40% = X.X - [Brief reason]
+- Domain Overlap: X/5 x 15% = X.X - [Brief reason]
+- Technical Depth Match: X/5 x 15% = X.X - [Brief reason]
+- Culture/Org Fit: X/5 x 15% = X.X - [Brief reason]
+- Probability of Progress: X/5 x 15% = X.X - [Brief reason]
 
-## Final Score Calculation
+Key Strengths:
 
-**Total Score = Sum of all weighted categories**
-- Leadership Alignment (X/5 × 0.40)
-- Domain Overlap (X/5 × 0.15)
-- Technical Depth Match (X/5 × 0.15)
-- Culture/Org Fit (X/5 × 0.15)
-- Probability of Progress (X/5 × 0.15)
+- [Strength]
+- [Strength]
+- [Strength]
 
-**Result:** 0-25 scale
+Friction Points:
 
-## Special Cases
+- [Friction]
+- [Friction]
 
-### Product Manager Roles
-Acceptable when emphasizing:
-- Delivery coordination and execution
-- Stakeholder alignment
-- Ambiguity navigation
-- Cross-functional leadership
+Link: [URL]
 
-Score LOW when core focus is:
-- Product vision and strategy definition
-- Feature prioritization and roadmapping
-- Market research and competitive analysis
+## Edge Cases
 
-### Overqualification
-Treat as a **fit signal, not a penalty**. If Cody is "overqualified," it likely means strong leadership alignment. Score Leadership Alignment normally, then assess Probability of Progress for hiring likelihood.
+If Role Score Already Exists (Method Unchanged):
+"Found in previous conversation: X/25. [Brief breakdown]. Use this or re-score?"
 
-### Compensation Override
-Roles paying **$225,000+ total compensation** can override technical stretch concerns in Category 3, but still subject to technical platform ownership cap.
+If Role Score Exists (Method Changed):
+"Previous score: X/25. Scoring method updated [note change]. Re-scoring now."
+
+If Role Is Technical Platform Ownership:
+"Technical platform ownership role - capped at 14/25. Skip."
+
+If Insufficient Information:
+"Need clarification: [specific question]?"
+
+## Quality Checks
+
+- Checked past conversations
+- Applied weighted framework correctly
+- Scored each category independently
+- Verified technical ownership ceiling if applicable
+- Kept analysis concise
+
+## Remember
+
+- Consistency is critical: Same role = same score (unless method changed)
+- Independence matters: Score each category separately
+- Context matters: Use resume/STAR stories to verify fit
+- Honesty matters: Call out real friction points

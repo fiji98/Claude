@@ -1,133 +1,299 @@
-# Daily Job Search - Standard Operating Procedure
+# Combined Job Search (Indeed + Dice) - SKILL.md
 
-## Objective
-Execute comprehensive job searches across all available connectors, apply consistent scoring, maintain zero scoring drift across conversations.
+## Purpose
 
-## Target Parameters
+Execute comprehensive job searches across Indeed and Dice connectors, apply consistent scoring framework, and maintain application tracking. Ensure zero scoring drift across all conversations.
 
-### Compensation
-- **Minimum:** $180,000+ total compensation (base + bonus)
-- **Override:** Roles paying $225,000+ can override technical stretch concerns
+## Core Documents
 
-### Location
+- Resume: /mnt/project/Cody_Moore_Resume.docx
+- STAR Stories: /mnt/project/Cody_Moore_Final_Reflection_and_STAR_Stories.pdf
+- Scoring Framework: Below (NEVER DEVIATE)
+
+## Search Parameters
+
+### Target Compensation
+
+- Minimum: $180K+ total compensation (base + bonus)
+- Override: Roles paying $225K+ can override technical stretch concerns
+
+### Target Locations
+
 - Remote US (primary)
 - Hybrid Houston, TX (secondary)
 
 ### Job Type
+
 - Full-time only
 
 ### Posting Recency
-- **Indeed:** Last 72 hours when available
-- **Dice:** Last 7 days (closest available filter)
-- **LinkedIn:** Last 7 days (when connector available)
-- **Glassdoor:** Last 7 days (when connector available)
-- **ZipRecruiter:** Last 7 days (when connector available)
 
-## Target Keywords (Search ALL)
+- Indeed: Last 72 hours (when available)
+- Dice: Last 7 days (closest available filter)
 
-Execute searches for each of these keywords across all available connectors:
+### Target Keywords (Search ALL of these)
 
 1. Senior Program Manager
-2. Principal Program Manager
-3. Director Program Management
-4. Portfolio Manager
-5. Portfolio Manager IT
-6. Product Manager
-7. Senior Product Manager
-8. Business Program Manager
-9. Operations Manager
-10. Transformation Lead
+1. Principal Program Manager
+1. Director Program Management
+1. Portfolio Manager
+1. Portfolio Manager IT
+1. Product Manager
+1. Senior Product Manager
+1. Business Program Manager
+1. Operations Manager
+1. Transformation Lead
 
-## Execution Workflow
+## Search Execution Workflow
 
-### Step 1: Execute Searches
+### Step 1: Indeed Searches
 
 For each keyword in target list:
-- Run search on Indeed
-- Run search on Dice
-- Run search on LinkedIn when available
-- Run search on Glassdoor when available
-- Run search on ZipRecruiter when available
+Indeed:search_jobs(
+country_code="US",
+job_type="fulltime",
+location="remote",
+search="[keyword]"
+)
 
-### Step 2: Consolidate Results
+### Step 2: Dice Searches
 
-Combine all results from all sources:
+For each keyword in target list:
+Dice:search_jobs(
+keyword="[keyword]",
+location="Remote",
+workplace_types=["Remote"],
+employment_types=["FULLTIME"],
+posted_date="SEVEN",
+jobs_per_page=20
+)
+
+### Step 3: Consolidation and Deduplication
+
+- Combine all results from both sources
 - Remove duplicate companies/roles (same company + similar title = duplicate)
-- Filter out roles below $180,000 threshold
+- Filter out roles below $180K threshold
 - Sort by posting date (newest first)
 
-### Step 3: Score Each Role
+### Step 4: Scoring (CRITICAL - FOLLOW ABSOLUTE RULE)
 
-For EVERY role, follow this process:
+FOR EVERY SINGLE ROLE:
 
-**3a. Check Past Scores FIRST (CRITICAL - DO NOT SKIP)**
+A. Search Past Conversations FIRST
+conversation_search(
+query="[Company Name] [Role Title]",
+max_results=3
+)
 
-Use conversation_search with company name + role title
+B. Decision Tree
 
-**IF SCORE EXISTS:**
-- Use that exact score
-- Skip to classification
-- Mark as previously_scored: true
+- IF SCORE EXISTS: Use that exact score, do NOT re-evaluate
+- IF NO SCORE EXISTS: Proceed to Step C
+- NEVER re-score a previously evaluated role
 
-**IF NO SCORE EXISTS:**
-- Proceed to 3b
+C. Score Fresh Roles Only
 
-**3b. Gate Check - Technical Platform Ownership**
+Gate Check - Technical Platform Ownership (2+ YES = Cap at 14/25):
 
-Check if role meets 2+ of these criteria:
 1. Managing IT engineers directly?
-2. Final authority on platform configuration/architecture?
-3. Platform reliability/uptime accountability?
-4. Day-one technical platform expertise required?
-5. Hands-on technical implementation ownership?
+1. Final authority on platform configuration/architecture?
+1. Platform reliability/uptime accountability?
+1. Day-one technical platform expertise required?
+1. Hands-on technical implementation ownership?
 
-**IF 2+ YES (Platform Ownership):**
-- Cap total score at 14/25
-- Mark as auto-skip
-- Skip to classification
+IF 2+ YES: Cap total score at 14/25 - AUTOMATIC SKIP
 
-**IF 0-1 YES:**
-- Proceed to 3c
+IF 0-1 YES: Apply full scoring framework:
 
-**3c. Calculate Score**
+Category Scores (0-5 scale):
 
-Apply scoring framework from `score_role.md`:
-- Score each category 0-5
-- Apply weights (40%, 15%, 15%, 15%, 15%)
-- Generate total score (0-25 scale)
-- Provide reasoning for each category
+1. Leadership Alignment (40% weight)
+- Cross-functional delivery leadership
+- Program-level ownership
+- Senior judgment and strategic clarity
+- Organizational leverage through delivery (not hands-on technical)
+- Score 0-5, then multiply by 0.40
+1. Domain Overlap (15% weight)
+- SaaS, modernization, enterprise systems, research, operations, B2B tech
+- Professional services consulting does not equal Internal IT delivery (2-point penalty)
+- Score 0-5, then multiply by 0.15
+1. Technical Depth Match (15% weight)
+- Delivery coordination and systems thinking
+- NOT deep engineering/infrastructure ownership
+- NOT technical platform ownership
+- Score 0-5, then multiply by 0.15
+1. Culture/Organizational Fit (15% weight)
+- Company maturity, pace, structure
+- Leadership style alignment
+- Structured vs startup environment
+- Score 0-5, then multiply by 0.15
+1. Probability of Progress (15% weight)
+- Background alignment
+- Experience requirements match
+- Hiring patterns
+- Clearance requirements = automatic blocker
+- Score 0-5, then multiply by 0.15
 
-### Step 4: Classify Roles
+Total Score: Sum of all weighted scores (0-25 scale)
 
-Apply classification from `classify_role.md`:
-- **22-25:** Pursue Aggressively
-- **18-22:** Selective Apply (Low Expectation)
-- **Below 18:** Skip
+### Step 5: Classification
 
-Check auto-skip criteria even for roles scoring 18+
+Scoring Thresholds:
 
-### Step 5: Generate Output
+- 22-25: Pursue Aggressively (delivery leadership roles)
+- 20-21: Pursue Aggressively (with friction noted)
+- 18-19: Selective Apply (Low Expectation)
+- Below 18: Skip
 
-Create final report with:
-- NEW High-Priority Roles (20+) with full details
-- Roles Already Scored (from past conversations)
-- Current Top 5 to Pursue (all sources combined)
-- Roles Filtered Out (with counts and reasons)
-- Immediate Action Items (this week and next week)
+Automatic Skip Criteria:
 
-## Success Criteria
+- Sales/business development roles (revenue generation focus)
+- HR operations/people enablement roles
+- Deep technical implementation roles
+- Roles requiring security clearance (unless user eligible)
+- Domain requiring specific certification user doesn't have
 
-- All 10 keywords searched across all available connectors
-- Zero scoring drift (same role = same score every time)
-- Clear pursuit recommendations
-- Direct application links for all roles
-- Honest friction point assessment
+## Output Format
 
-## Edge Cases
+# COMBINED JOB SEARCH RESULTS - [Date]
 
-- **No new roles found:** Report this clearly, don't force low-quality results
-- **Connector timeout/error:** Continue with available connectors, note which failed
-- **Duplicate roles across sources:** Keep the one with most detail, note all sources
-- **Scoring conflicts:** Past score always wins, never re-score
-- **Ambiguous compensation:** If can't determine from multiple fields, note as "Not listed"
-- **Borderline platform ownership:** When unsure, ask user or proceed with caution
+Search Summary:
+
+- Indeed: X keywords searched, Y roles reviewed
+- Dice: X keywords searched, Y roles reviewed
+- Total Unique Roles: Z
+- Roles Meeting $180K+: N
+- NEW Roles Scoring 20+: M
+
+-----
+
+## NEW HIGH-PRIORITY ROLES (20+)
+
+### [Company Name] - [Role Title]
+
+SCORE: X/25 | [Classification] | [Source: Indeed/Dice]
+Location: [Location] | Compensation: [Compensation] | Posted: [Date]
+
+Breakdown:
+
+- Leadership Alignment: X/5 (weighted X.X)
+- Domain Overlap: X/5 (weighted X.X)
+- Technical Depth Match: X/5 (weighted X.X)
+- Culture/Org Fit: X/5 (weighted X.X)
+- Probability of Progress: X/5 (weighted X.X)
+
+Why Pursue:
+
+- [Key strength 1]
+- [Key strength 2]
+- [Key strength 3]
+
+Friction Points:
+
+- [Friction 1]
+- [Friction 2]
+
+Link: [URL]
+
+-----
+
+## ROLES ALREADY SCORED (Previously Evaluated)
+
+### [Company Name] - [Role Title]
+
+EXISTING SCORE: X/25 | [Status: Applied/Not Applied]
+Location: [Location] | Compensation: [Compensation]
+Link: [URL]
+
+-----
+
+## CURRENT TOP 5 TO PURSUE (All Sources Combined)
+
+1. [Company] - [Role] (X/25) - [Status]
+1. [Company] - [Role] (X/25) - [Status]
+1. [Company] - [Role] (X/25) - [Status]
+1. [Company] - [Role] (X/25) - [Status]
+1. [Company] - [Role] (X/25) - [Status]
+
+-----
+
+## ROLES FILTERED OUT
+
+Below $180K Threshold: X roles
+Technical Platform Ownership: X roles
+Sales/BD Focus: X roles
+Domain Mismatch: X roles
+Clearance Required: X roles
+Below 20 Score: X roles
+
+-----
+
+IMMEDIATE ACTION ITEMS:
+
+This Week:
+
+- [Highest priority unapplied role]
+- [Second priority unapplied role]
+
+Next Week:
+
+- [Third priority unapplied role]
+
+## Quality Checks Before Finalizing
+
+- Searched past conversations for ALL roles before scoring
+- Used existing scores where found (no re-evaluation)
+- Applied gate checks for technical platform ownership
+- Scored each category independently (0-5 scale)
+- Applied correct weightings (40%, 15%, 15%, 15%, 15%)
+- Verified compensation meets $180K+ threshold
+- Checked for clearance requirements
+- Identified friction points honestly
+- Provided direct links to all roles
+- Updated application status for known applied roles
+
+## Critical Reminders
+
+ABSOLUTE RULE - NEVER VIOLATE:
+Before scoring ANY role, Claude MUST:
+
+1. Call conversation_search with company name + role title
+1. If score exists then use that exact score
+1. If no score exists then apply locked framework
+1. NEVER re-score a previously evaluated role
+
+Scoring Consistency:
+
+- Same role = same score across all conversations
+- No drift, no reinterpretation, no adjustments
+- Framework is locked and never changes
+
+Compensation Override:
+
+- Roles paying $225K+ total comp can override technical stretch
+- Still cap at 14/25 for technical platform ownership
+
+Product Manager Roles:
+
+- Acceptable when emphasizing delivery coordination
+- Score low when core focus is product vision/strategy
+- No automatic disqualification based on title alone
+
+## Integration Notes
+
+This skill should be triggered by user saying:
+
+- "Run Indeed Job Prompt"
+- "Run combined job search"
+- "Search for new roles"
+- "Run daily job search"
+
+When triggered, execute full workflow across ALL 10 keywords on both Indeed and Dice, then consolidate and present results.
+
+## Remember
+
+- Consistency over everything - Same role must score identically every time
+- Search first, score second - Never skip the conversation_search step
+- Honesty about friction - Call out real gaps and challenges
+- Links are critical - Every role needs a clickable application link
+- Application tracking matters - Update status for known applied/rejected roles
