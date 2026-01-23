@@ -75,6 +75,35 @@ jobs_per_page=20
 - Filter out roles below $180K threshold
 - Sort by posting date (newest first)
 
+### Step 3.5: Validate Job Postings Are Still Active (CRITICAL)
+
+FOR EVERY JOB FOUND:
+
+**A. Web Search Verification**
+```
+WebSearch: "[Company Name] [Job Title] 2026"
+```
+
+**B. Validation Checks**
+1. Confirm job posting appears in current 2026 search results
+2. Verify posting date is within last 7 days (Dice) or 72 hours (Indeed)
+3. Check that the job URL is still accessible
+4. Filter out any postings older than directive limits
+
+**C. Filtering Rules**
+- IF posting not found in current search: REMOVE (expired/filled)
+- IF posting date > 7 days old: REMOVE (stale listing)
+- IF URL returns 404/expired: REMOVE (no longer active)
+- IF job appears to be reposted old listing: FLAG for manual review
+
+**D. Documentation**
+For each removed job, note:
+- Reason for removal (expired, stale, URL dead)
+- Original posting date if available
+- Company and title for reference
+
+ONLY proceed to scoring with VALIDATED, ACTIVE postings.
+
 ### Step 4: Scoring (CRITICAL - FOLLOW ABSOLUTE RULE)
 
 FOR EVERY SINGLE ROLE:

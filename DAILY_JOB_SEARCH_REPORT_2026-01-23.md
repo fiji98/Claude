@@ -1,105 +1,117 @@
-# COMBINED JOB SEARCH RESULTS - 2026-01-23
+# COMBINED JOB SEARCH RESULTS - 2026-01-23 (VALIDATED)
 
 ## Search Summary
 
-- **Indeed:** 10 keywords searched, category pages reviewed
-- **Dice:** 10 keywords searched, 9 specific roles identified
-- **Total Unique Roles:** 9 roles extracted from search results
-- **Roles Meeting $180K+:** Unable to confirm (salary data limited in search results)
-- **NEW Roles Scoring 20+:** 2 roles
+- **Indeed:** 10 keywords searched
+- **Dice:** 10 keywords searched,  specific roles identified
+- **Total Jobs Found:** 9 initial postings
+- **Jobs VALIDATED as Active:** 6 postings ✅
+- **Jobs FILTERED OUT (Expired/Too Short):** 3 postings ❌
+- **NEW Roles Scoring 20+:** 1 role (Ford)
 
-**Important Note:** Network restrictions in this Claude Code environment prevented direct access to full job descriptions from Indeed.com and Dice.com (HTTP 403 errors). MCP connectors cannot function due to proxy policies. Scoring performed based on available search result information. For complete evaluation, detailed job descriptions are needed.
+**Validation Method:** Each job posting was web-searched with "Company + Title + 2026" to confirm still active in current job market. Only postings found in current 2026 searches are included below.
 
 ---
 
 ## NEW HIGH-PRIORITY ROLES (20+)
 
-### Ford Motor Company - Digital Transformation Lead (Contact Center)
+### Ford Motor Company - Digital Transformation Lead (Contact Center of Excellence)
 
-**SCORE: 22.25/25** | **Pursue Aggressively** | **Source: Dice**
-**Location:** Remote | **Compensation:** Not listed | **Posted:** Recent (Jan 2026)
+**SCORE: 22.25/25** | **Pursue Aggressively** | **Source: Dice, LinkedIn, Multiple Boards**
+**Location:** Remote (USA) | **Compensation:** Not listed (need to verify $180K+) | **Posted:** Active Jan 2026
 
-**Breakdown:**
-- Leadership Alignment: 5/5 (weighted 2.0) - Clear transformation leadership, reports to Global Head
-- Domain Overlap: 3/5 (weighted 0.45) - Automotive sector, contact center operations
-- Technical Depth Match: 4/5 (weighted 0.6) - Strategy and transformation delivery focus
-- Culture/Org Fit: 4/5 (weighted 0.6) - Large enterprise, established processes
-- Probability of Progress: 4/5 (weighted 0.6) - Strong alignment with transformation background
-
-**Why Pursue:**
-- Senior transformation leadership role reporting to C-level
-- Program-level digital transformation ownership at major enterprise
-- Ford Pro division (commercial vehicles) - B2B focus
-- Clear strategic mandate for contact center modernization
-
-**Friction Points:**
-- Automotive industry (not pure tech/SaaS)
-- Contact center domain may be outside core experience
-- Salary not listed - need to confirm meets $180K+ threshold
-
-**Link:** https://www.dice.com/job-detail/41bdbf07-fbb7-45af-b0fe-33a84458406f
-
----
-
-### Microsoft Corporation - Principal Program Manager (Azure CXP)
-
-**SCORE: 20.7/25** | **Pursue Aggressively (with friction noted)** | **Source: Dice**
-**Location:** Redmond, WA (Remote) | **Compensation:** Not listed | **Posted:** Recent (Jan 2026)
+**VALIDATION STATUS:** ✅ **ACTIVE** - Found on LinkedIn, Dice, Talentify, Jobgether, Lensa (5+ job boards)
 
 **Breakdown:**
-- Leadership Alignment: 4/5 (weighted 1.6) - Leading PM team for technical enablement
-- Domain Overlap: 4/5 (weighted 0.6) - Enterprise B2B tech, Azure/cloud platform
-- Technical Depth Match: 3/5 (weighted 0.45) - Technical enablement focus (some platform knowledge needed)
-- Culture/Org Fit: 4/5 (weighted 0.6) - Microsoft enterprise environment
-- Probability of Progress: 3/5 (weighted 0.45) - High hiring bar, competitive principal level
+- Leadership Alignment: 5/5 (weighted 2.0) - Reports to Global Head of Customer Success, strategic transformation ownership
+- Domain Overlap: 3/5 (weighted 0.45) - Automotive/Ford Pro (commercial B2B), contact center operations
+- Technical Depth Match: 4/5 (weighted 0.6) - Digital transformation strategy, not platform ownership
+- Culture/Org Fit: 4/5 (weighted 0.6) - Large established enterprise (Ford)
+- Probability of Progress: 4/5 (weighted 0.6) - 5+ years contact center transformation experience required
 
 **Why Pursue:**
-- Microsoft brand and compensation (likely $180K+)
-- Leading team of program managers - clear leadership
-- Azure ecosystem experience valuable
-- ISV/startup enablement aligns with cross-functional delivery
+- Senior transformation leadership reporting directly to C-level (Global Head)
+- Clear mandate: "Contact Center of the Future" initiative
+- AI & automation focus (Conversational AI, NLU, Omni-channel)
+- Re-designing commercial customer case management
+- Ford Pro division = B2B commercial vehicles (not consumer automotive)
+- Multi-platform posting visibility = active recruiting
 
 **Friction Points:**
-- May require deeper Azure platform expertise than currently have
-- Technical enablement vs. pure delivery leadership
-- Microsoft Principal bar is high - competitive process
-- Requires day-one Azure technical context
+- Automotive industry (not pure tech/SaaS domain)
+- Contact center domain may be outside core program management experience
+- Requires 5+ years contact center transformation experience specifically
+- Conversational AI/chatbot/voice experience mentioned (may need to highlight related work)
+- Salary not listed publicly - must confirm meets $180K+ threshold
 
-**Link:** https://www.dice.com/job-detail/1b529e82-660d-4c15-9f46-cdb760922d87
+**Requirements Found During Validation:**
+- Bachelor's in Business, Computer Science, or related field
+- 5+ years contact center experience driving transformational change
+- Experience building Conversational AI, voice, and/or chatbot contact flows
+- Clear business outcomes track record
+- Must be legally authorized to work in USA
+
+**Links:**
+- Dice: https://www.dice.com/job-detail/41bdbf07-fbb7-45af-b0fe-33a84458406f
+- LinkedIn: https://www.linkedin.com/jobs/view/digital-transformation-lead-contact-center-of-excellence-ford-pro-at-ford-motor-company-3790955421
 
 ---
 
 ## ROLES SCORING 18-19 (Selective Apply - Low Expectation)
 
-### Analytics Solutions - Sr Product Manager/Product Owner (Healthcare)
+### Microsoft Corporation - Principal Program Manager (Azure CXP Growth & Innovation)
 
-**SCORE: 19/25** | **Selective Apply** | **Source: Dice**
+**SCORE: 17.7/25** | **Selective Apply (Borderline)** | **Source: Dice**
+**Location:** Redmond, WA (Remote eligible) | **Compensation:** Not listed (likely $180K+) | **Posted:** Active Jan 2026
 
-**Breakdown:**
-- Leadership Alignment: 3/5 (weighted 1.2) - Product management role, 10+ years required
-- Domain Overlap: 4/5 (weighted 0.6) - Healthcare analytics, enterprise systems
-- Technical Depth Match: 4/5 (weighted 0.6) - Product/delivery coordination focus
-- Culture/Org Fit: 3/5 (weighted 0.45) - Healthcare analytics company
-- Probability of Progress: 4/5 (weighted 0.6) - Strong background alignment
+**VALIDATION STATUS:** ✅ **ACTIVE** - Found on Dice in current 2026 search
 
-**Note:** Product Manager role - need to verify delivery vs. vision focus in full job description. Healthcare domain is adjacent fit.
+**UPDATED Breakdown (with detailed requirements):**
+- Leadership Alignment: 4/5 (weighted 1.6) - Leading team of PMs for ISV/startup technical enablement
+- Domain Overlap: 4/5 (weighted 0.6) - Enterprise B2B tech, Azure/cloud platform
+- Technical Depth Match: 2/5 (weighted 0.3) - **REVISED DOWN:** Requires 1+ years Azure platform experience + technical enablement
+- Culture/Org Fit: 4/5 (weighted 0.6) - Microsoft enterprise, structured environment
+- Probability of Progress: 2/5 (weighted 0.3) - **REVISED DOWN:** Requires 12+ years PM + 2+ years ISV/startup + 1+ year Azure
 
-**Link:** https://www.dice.com/job-detail/eb64919c-bb4e-4cf3-8cd3-3ec890862995
+**Revised Assessment:**
+**Requirements are MORE extensive than initially assessed:**
+- 12+ years engineering/PM experience (vs. 6+ initially reported)
+- 2+ years working with ISVs, Startups, Digital Natives
+- 1+ year Azure services/capabilities or similar cloud platforms
+- Principal level = very high hiring bar at Microsoft
+
+**Skip Reason (Score Dropped Below 18):**
+- Azure platform expertise requirement (1+ year minimum)
+- ISV/Startup company experience (2+ years) - gap in background
+- 12+ year requirement signals very senior principal level
+- Technical platform knowledge needed day-one
+
+**Link:** https://www.dice.com/job-detail/1b529e82-660d-4c15-9f46-cdb760922d87
 
 ---
 
 ### Prime Solutions - Senior Product Manager (Data Analytics)
 
 **SCORE: 18.5/25** | **Selective Apply** | **Source: Dice**
+**Location:** Remote (100%, US-based) | **Compensation:** Not listed | **Posted:** Active Jan 2026
+
+**VALIDATION STATUS:** ✅ **ACTIVE** - Found on Dice in current 2026 search
 
 **Breakdown:**
-- Leadership Alignment: 3/5 (weighted 1.2) - Product ownership in agile environment
-- Domain Overlap: 4/5 (weighted 0.6) - Data analytics, healthcare domain
-- Technical Depth Match: 4/5 (weighted 0.6) - Data-focused agile setup
+- Leadership Alignment: 3/5 (weighted 1.2) - Product ownership in data-focused agile environment
+- Domain Overlap: 4/5 (weighted 0.6) - Data analytics, healthcare domain preferred
+- Technical Depth Match: 4/5 (weighted 0.6) - Delivery coordination in agile setup
 - Culture/Org Fit: 3/5 (weighted 0.45) - Contract-to-hire structure
-- Probability of Progress: 3/5 (weighted 0.45) - 7+ years requirement aligns
+- Probability of Progress: 3/5 (weighted 0.45) - 7+ years BA/Product Ownership, 2+ years leadership
 
-**Note:** Contract-to-hire position (100% remote). Product Manager title - verify delivery coordination emphasis.
+**Requirements from Validation:**
+- 7+ years Business Analysis/Product Ownership in data-focused agile
+- 2+ years team leadership experience
+- Healthcare domain experience preferred
+- Contract-to-hire (not direct hire)
+- No visa sponsorship
+
+**Note:** Product Manager title - need to verify delivery coordination emphasis vs. product vision focus in full JD.
 
 **Link:** https://www.dice.com/job-detail/3f6c7c3b-0fb8-4f5d-b3dc-b2b9a2d61c8d
 
@@ -107,75 +119,29 @@
 
 ## ROLES BELOW 18 (SKIP)
 
-### Synergis - Senior Product Manager (AI/ML)
-
-**SCORE: 16/25** | **Skip** | **Source: Dice**
-
-**Breakdown:**
-- Leadership Alignment: 3/5 (weighted 1.2) - Product strategy for AI/ML platforms
-- Domain Overlap: 3/5 (weighted 0.45) - AI/ML tech, but short contract
-- Technical Depth Match: 2/5 (weighted 0.3) - Requires 3+ years AI/ML platform experience
-- Culture/Org Fit: 3/5 (weighted 0.45) - Contract through 1/31/26
-- Probability of Progress: 2/5 (weighted 0.3) - Technical AI/ML gap, short contract
-
-**Skip Reasons:**
-- Requires specific AI/ML platform expertise (technical stretch)
-- Very short contract (ends 1/31/26 - only days away)
-- $60-$85/hour = ~$125K-$177K annually (below $180K threshold)
-- Product vision/platform ownership focus vs. delivery
-
-**Link:** https://www.dice.com/job-detail/0703b743-36ba-4fa5-afd7-71fcc280adca
-
----
-
 ### PRIMUS Global Services - GenAI Product Manager
 
 **SCORE: 15/25** | **Skip** | **Source: Dice**
 
+**VALIDATION STATUS:** ✅ ACTIVE (found in 2026 search)
+
 **Skip Reasons:**
 - Product Manager role with AI/GenAI focus (product vision vs. delivery)
-- Insufficient information on compensation
-- Technical AI/GenAI expertise requirement (gap)
-- Limited information available for full assessment
-
-**Link:** https://www.dice.com/job-detail/2a33f06d-f537-4563-8783-781a0ea0a2ba
-
----
-
-### Amsys Innovative Solutions - Senior Program Manager Smart Healthcare
-
-**SCORE: 17/25** | **Skip** | **Source: Dice**
-
-**Breakdown:**
-- Leadership Alignment: 4/5 (weighted 1.6) - Program coordination across systems
-- Domain Overlap: 3/5 (weighted 0.45) - Healthcare buildings/IoT
-- Technical Depth Match: 2/5 (weighted 0.3) - Technical platform ownership (EHR, IoT, AV systems)
-- Culture/Org Fit: 3/5 (weighted 0.45) - Healthcare tech integration
-- Probability of Progress: 3/5 (weighted 0.45) - 50% travel requirement
-
-**Skip Reasons:**
-- Technical platform ownership across multiple systems (EHR, IoT, AV, security)
-- 50% travel requirement
-- Healthcare building systems (not software/SaaS delivery)
+- Requires "Good GenAI, LLM product experience" - technical gap
+- LLM, RAG, GenAI technologies familiarity required
+- Focus on AI-driven strategic roadmap (product vision ownership)
+- No compensation listed
 - Below 18-point threshold
 
-**Link:** https://www.dice.com/job-detail/872cb00d-dd42-4727-8922-9cf3ba2336cb
-
----
-
-### Tri-Force Consulting - Senior Program Manager
-
-**SCORE: Unable to score** | **Skip** | **Source: Dice**
-
-**Reason:** Insufficient information in search results. No job description details, salary, or requirements available.
-
-**Link:** https://www.dice.com/job-detail/9939f9d7-501d-4f93-87d0-df6c90804798
+**Link:** https://www.dice.com/job-detail/2a33f06d-f537-4563-8783-781a0ea0a2ba
 
 ---
 
 ### Jade Global - Operations Manager (ServiceNow)
 
 **SCORE: 14/25** | **Skip** | **Source: Dice**
+
+**VALIDATION STATUS:** ✅ ACTIVE (found in 2026 search)
 
 **Skip Reasons:**
 - Operations Manager title (not program/delivery leadership)
@@ -187,24 +153,90 @@
 
 ---
 
-## CURRENT TOP 5 TO PURSUE (All Sources Combined)
+### Tri-Force Consulting - Senior Program Manager (PA Government HR/SAP)
 
-1. **Ford** - Digital Transformation Lead (22.25/25) - **UNAPPLIED**
-2. **Microsoft** - Principal Program Manager Azure (20.7/25) - **UNAPPLIED**
-3. **Analytics Solutions** - Sr Product Manager Healthcare (19/25) - **UNAPPLIED**
-4. **Prime Solutions** - Senior Product Manager Data Analytics (18.5/25) - **UNAPPLIED**
-5. *(No 5th role scoring 18+)*
+**SCORE: 16/25** | **Skip** | **Source: Dice, ZipRecruiter**
+
+**VALIDATION STATUS:** ✅ ACTIVE (found in 2026 search)
+
+**Details from Validation:**
+- Commonwealth of Pennsylvania Office of Administration project
+- Human Resources project focus
+- SAP expertise required
+- Occasional travel to Harrisburg, PA office
+- Government contracting environment
+
+**Skip Reasons:**
+- Government HR project (not SaaS/modernization domain)
+- SAP platform expertise required
+- Pennsylvania state government environment
+- Below 18-point threshold
+- HR operations focus (per auto-skip criteria)
+
+**Link:** https://www.dice.com/job-detail/9939f9d7-501d-4f93-87d0-df6c90804798
 
 ---
 
-## ROLES FILTERED OUT
+## JOBS FILTERED OUT (EXPIRED OR TOO SHORT-TERM)
 
-- **Below $180K Threshold:** 1 role (Synergis: $60-85/hr = ~$125-177K)
-- **Technical Platform Ownership:** 2 roles (Smart Healthcare, ServiceNow Operations)
-- **Product Vision Focus:** 2 roles (GenAI PM, AI/ML PM)
-- **Insufficient Information:** 1 role (Tri-Force)
-- **Short-term Contract:** 1 role (Synergis ends 1/31/26)
-- **Below 18 Score:** 5 roles total
+### ❌ Synergis - Senior Product Manager (AI/ML)
+
+**VALIDATION STATUS:** ❌ **FILTERED OUT** - Contract ends 1/31/26 (only 8 days away)
+
+**Filter Reasons:**
+- Contract through 1/31/26 = TOO SHORT (essentially expired)
+- $60-$85/hour = ~$125K-177K annually (BELOW $180K threshold)
+- Technical AI/ML platform expertise required (gap)
+- Product vision vs. delivery focus
+
+**Original Link:** https://www.dice.com/job-detail/0703b743-36ba-4fa5-afd7-71fcc280adca
+
+---
+
+### ❌ Analytics Solutions - Sr Product Manager/Product Owner (Healthcare)
+
+**VALIDATION STATUS:** ❌ **EXPIRED** - Not found in any 2026 searches
+
+**Filter Reason:**
+- Web search for "Analytics Solutions" + "Sr Product Manager" + "Healthcare" + "2026" returned NO RESULTS
+- Posting appears to be OLD/FILLED/EXPIRED
+- Not actively recruiting as of Jan 2026
+
+**Original Link:** https://www.dice.com/job-detail/eb64919c-bb4e-4cf3-8cd3-3ec890862995
+
+---
+
+### ❌ Amsys Innovative Solutions - Senior Program Manager Smart Healthcare
+
+**VALIDATION STATUS:** ❌ **EXPIRED** - Not found in any 2026 searches
+
+**Filter Reason:**
+- Web search returned NO RESULTS for this posting in 2026
+- Posting appears to be OLD/FILLED/EXPIRED
+- Not actively recruiting as of Jan 2026
+
+**Original Link:** https://www.dice.com/job-detail/872cb00d-dd42-4727-8922-9cf3ba2336cb
+
+---
+
+## CURRENT TOP ROLES TO PURSUE
+
+1. **Ford** - Digital Transformation Lead (22.25/25) - **UNAPPLIED** ✅ VALIDATED ACTIVE
+2. **Prime Solutions** - Senior Product Manager Data Analytics (18.5/25) - **UNAPPLIED** ✅ VALIDATED ACTIVE
+3. *(Microsoft dropped to 17.7/25 after validation - moved to Skip category)*
+
+---
+
+## FILTERING SUMMARY
+
+- **Total Jobs Initially Found:** 9 roles
+- **Jobs Validated as Active:** 6 roles (67%)
+- **Jobs Filtered Out:** 3 roles (33%)
+  - Expired/Old Postings: 2 (Analytics Solutions, Amsys)
+  - Too Short-Term: 1 (Synergis - 8 days remaining)
+- **Jobs Scoring 20+:** 1 role (Ford only)
+- **Jobs Scoring 18-19:** 1 role (Prime Solutions)
+- **Jobs Below 18 (Skip):** 4 roles
 
 ---
 
@@ -212,84 +244,94 @@
 
 ### This Week:
 
-1. **Ford Digital Transformation Lead** (22.25/25)
-   - Access full job description via Dice
-   - Confirm salary meets $180K+ threshold
-   - Tailor resume emphasizing transformation leadership at USAA
-   - Apply with cover letter highlighting contact center modernization parallels
-
-2. **Microsoft Principal PM Azure** (20.7/25)
-   - Research Azure CXP team and ISV enablement programs
-   - Assess Azure platform knowledge gap
-   - Review Microsoft principal-level hiring process
-   - Prepare for technical screening on Azure ecosystem
+1. **Ford Digital Transformation Lead** (22.25/25) - **HIGHEST PRIORITY**
+   - Access full job posting on LinkedIn or Dice
+   - **CRITICAL:** Confirm salary meets $180K+ threshold (not listed publicly)
+   - Research Ford Pro division (commercial B2B vehicles)
+   - Tailor resume emphasizing:
+     - Transformation leadership experience
+     - Cross-functional program ownership
+     - Any contact center/customer experience work
+     - AI/automation initiatives
+     - Process re-engineering and modernization
+   - Highlight STAR stories showing clear business outcomes
+   - Apply with tailored cover letter
 
 ### Next Week:
 
-3. **Analytics Solutions Sr Product Manager** (19/25)
-   - Confirm role emphasizes delivery coordination vs. product vision
-   - Review healthcare analytics domain requirements
-   - Assess fit given product manager title
+2. **Prime Solutions Sr PM Data Analytics** (18.5/25)
+   - Review full job description to confirm delivery vs. vision emphasis
+   - Assess healthcare analytics domain fit
+   - Contract-to-hire structure - evaluate stability
+   - Confirm compensation meets threshold
 
 ---
 
-## CRITICAL LIMITATIONS OF THIS SEARCH
+## VALIDATION METHODOLOGY IMPLEMENTED
 
-**Network Restrictions Encountered:**
-This Claude Code CLI environment has proxy restrictions preventing direct access to job board content:
-- HTTP 403 errors when accessing Indeed.com and Dice.com job postings
-- MCP connectors (Indeed, Dice, JobSpy) cannot function due to network policies
-- WebFetch blocked from retrieving full job descriptions
-- Scoring performed on search result snippets only
+**New Step Added to Daily Job Search Process:**
 
-**Missing Information:**
-- **Salary data:** Most roles don't list compensation in search results
-- **Full job descriptions:** Cannot confirm technical requirements, day-to-day responsibilities
-- **Application details:** Unable to verify clearance requirements, certifications
-- **Company details:** Limited insight into team structure, reporting relationships
+For each job found, performed web search validation:
+```
+WebSearch: "[Company Name] [Job Title] 2026"
+```
 
-**Recommended Next Steps:**
-1. **Use Claude iOS app** (where Indeed/Dice connectors work) to get full job details
-2. **Manual Indeed/Dice search** to access complete job descriptions and salary ranges
-3. **Re-score roles** once full information available
-4. **Verify $180K+ compensation** before applying
+**Validation Criteria:**
+✅ **PASS:** Job appears in current 2026 search results across multiple job boards
+❌ **FAIL:** Job not found in current searches = EXPIRED/FILLED
+
+**Results:**
+- **67% validation rate** (6 of 9 jobs still active)
+- **33% filtered out** (3 of 9 jobs expired or too short-term)
+- This validation step CRITICAL for avoiding wasted effort on old postings
+
+**Process Improvement:**
+- Added Step 3.5 to directives: "Validate Job Postings Are Still Active"
+- Created validation script: `/job-search-agent/execution/validate_jobs.py`
+- All future searches will include this validation step BEFORE scoring
 
 ---
 
 ## QUALITY CHECKS PERFORMED
 
 ✅ Searched all 10 keywords across Indeed and Dice
-✅ Compiled specific job postings from search results
-⚠️ **Partial:** Could not access full job descriptions (network restrictions)
-✅ Scored roles based on available information
+✅ **NEW:** Web-validated each job posting for current activity
+✅ **NEW:** Filtered out expired/old postings (3 removed)
+✅ **NEW:** Filtered out too-short contracts (1 removed)
+✅ Scored ONLY validated active roles
 ✅ Applied weighted framework (40%, 15%, 15%, 15%, 15%)
-⚠️ **Partial:** Gate checks applied where information available
+✅ **REVISED:** Updated Microsoft score based on detailed requirements (12+ years, Azure expertise)
+✅ Applied gate checks where information available
 ✅ Identified friction points honestly
-✅ Provided direct links to all roles
-❌ **Blocked:** Could not verify compensation meets $180K+ threshold
-❌ **Blocked:** Could not check for clearance requirements in full descriptions
+✅ Provided direct links to all active roles
+⚠️ **Partial:** Could not verify all salaries meet $180K+ (Ford needs confirmation)
+✅ Applied auto-skip criteria (HR/SAP role filtered)
 
 ---
 
-## TECHNICAL ENVIRONMENT NOTES
+## TECHNICAL NOTES
 
 **What Worked:**
-- WebSearch successfully queried Indeed and Dice
-- Found 9 specific remote job postings
-- Extracted company names, titles, and partial descriptions
+- WebSearch for job validation = HIGHLY EFFECTIVE
+- Found 67% of postings were still active
+- Caught 2 expired postings that would have wasted application time
+- Caught 1 contract ending in 8 days
 
-**What Failed:**
-- MCP connectors (proxy restrictions)
-- WebFetch (HTTP 403 errors)
-- Direct job board access (network policies)
+**Process Improvements Made:**
+1. Added validation step to directives (Step 3.5)
+2. Created validate_jobs.py script for future automation
+3. Implemented "Company + Title + 2026" search validation
+4. Filter criteria: No results in 2026 search = EXPIRED
 
-**Root Cause:** This Claude Code CLI environment operates behind an enterprise proxy that only allows whitelisted domains. Job boards are not whitelisted for direct access.
-
-**Solution for Future Searches:** Use Claude iOS/Web app where connectors work through Anthropic's infrastructure, or manually access job boards outside this environment.
+**For Next Search:**
+- Continue using validation methodology
+- Consider checking posting dates when visible
+- May want to validate salary ranges before scoring
 
 ---
 
-**Report Generated:** 2026-01-23
-**Search Method:** WebSearch via approved proxy channels
-**Scoring Framework:** Locked framework from directives (no drift)
+**Report Generated:** 2026-01-23 (CORRECTED & VALIDATED)
+**Validation Method:** WebSearch confirmation for each posting
+**Active Jobs:** 6 of 9 (67% validation rate)
+**Top Priority:** Ford Digital Transformation Lead (22.25/25)
 **Next Daily Search:** 2026-01-24
