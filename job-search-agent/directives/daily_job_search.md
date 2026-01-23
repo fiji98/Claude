@@ -75,34 +75,86 @@ jobs_per_page=20
 - Filter out roles below $180K threshold
 - Sort by posting date (newest first)
 
-### Step 3.5: Validate Job Postings Are Still Active (CRITICAL)
+### Step 3.5: Validate Job Postings Are Still Active (CRITICAL - STRICT ENFORCEMENT)
 
-FOR EVERY JOB FOUND:
+FOR EVERY JOB FOUND - MUST PASS ALL CHECKS:
 
-**A. Web Search Verification**
+**A. WebFetch the Actual Job Posting URL**
 ```
-WebSearch: "[Company Name] [Job Title] 2026"
+WebFetch(url="[job_url]", prompt="Extract: posting date, application status (accepting/closed), repost information, salary range")
 ```
 
-**B. Validation Checks**
-1. Confirm job posting appears in current 2026 search results
-2. Verify posting date is within last 7 days (Dice) or 72 hours (Indeed)
-3. Check that the job URL is still accessible
-4. Filter out any postings older than directive limits
+**B. MANDATORY Validation Checks (ALL must pass):**
 
-**C. Filtering Rules**
-- IF posting not found in current search: REMOVE (expired/filled)
-- IF posting date > 7 days old: REMOVE (stale listing)
-- IF URL returns 404/expired: REMOVE (no longer active)
-- IF job appears to be reposted old listing: FLAG for manual review
+1. **Application Status Check**
+   - Search posting for: "No longer accepting", "Position filled", "Closed", "Expired"
+   - IF ANY found → IMMEDIATE REJECT
 
-**D. Documentation**
-For each removed job, note:
-- Reason for removal (expired, stale, URL dead)
-- Original posting date if available
-- Company and title for reference
+2. **Posting Date Check**
+   - Extract actual posting date from the page
+   - Calculate days since posting
+   - Dice: IF > 7 days → REJECT
+   - Indeed: IF > 3 days (72 hours) → REJECT
 
-ONLY proceed to scoring with VALIDATED, ACTIVE postings.
+3. **Repost Age Check**
+   - Search for: "Reposted X ago", "Originally posted", "Posted X months ago"
+   - IF "year ago" OR "months ago" found → IMMEDIATE REJECT
+   - IF "Reposted" > 7 days ago → REJECT
+
+4. **Current Year Verification**
+   - Posting must show "2026" or "days ago" or "hours ago"
+   - IF shows 2025 or earlier → REJECT
+   - IF shows weeks/months ago → REJECT
+
+**C. WebSearch Secondary Verification**
+```
+WebSearch: "[Company] [Title] [City if applicable] posted:week"
+```
+- Posting MUST appear in results with recent posting indicator
+- IF not found in recent search → REJECT
+
+**D. Strict Filtering Rules**
+
+AUTOMATIC REJECTION if ANY of these:
+- ❌ "No longer accepting applications"
+- ❌ "Position filled" or "Closed" or "Expired"
+- ❌ Posted > 7 days ago (Dice) or > 72 hours (Indeed)
+- ❌ "Reposted 1 year ago" or any "months ago" or "weeks ago"
+- ❌ Shows 2025 or earlier date
+- ❌ Cannot extract posting date
+- ❌ WebFetch fails to load page
+- ❌ URL returns 404 or error
+
+**E. Documentation (Required for Each Job)**
+
+For EVERY job, log:
+```json
+{
+  "company": "...",
+  "title": "...",
+  "url": "...",
+  "validation_status": "PASS/FAIL",
+  "checks": {
+    "accepting_applications": "YES/NO",
+    "posting_date": "2026-01-XX or UNKNOWN",
+    "days_since_posted": N,
+    "repost_age": "NONE/X ago",
+    "fetched_successfully": true/false
+  },
+  "rejection_reason": "..." (if FAIL)
+}
+```
+
+**F. ZERO TOLERANCE**
+
+- If even ONE check fails → REJECT the job
+- If posting date is unclear → REJECT (assume old)
+- If cannot WebFetch the page → REJECT (assume expired)
+- When in doubt → REJECT
+
+**ONLY jobs passing ALL validation checks proceed to scoring.**
+
+**User has reported validation failures TWICE. This MUST NOT happen again.**
 
 ### Step 4: Scoring (CRITICAL - FOLLOW ABSOLUTE RULE)
 
