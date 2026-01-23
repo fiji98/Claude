@@ -17,11 +17,11 @@ Execute comprehensive job searches across all available connectors, apply consis
 - Full-time only
 
 ### Posting Recency
-- **Indeed:** Last 72 hours when available
-- **Dice:** Last 7 days (closest available filter)
-- **LinkedIn:** Last 7 days (when connector available)
-- **Glassdoor:** Last 7 days (when connector available)
-- **ZipRecruiter:** Last 7 days (when connector available)
+- **Indeed:** Last 72 hours
+- **Dice:** Last 7 days
+- **LinkedIn:** Last 72 hours
+- **Glassdoor:** Last 72 hours
+- **ZipRecruiter:** Last 72 hours
 
 ## Target Keywords (Search ALL)
 
